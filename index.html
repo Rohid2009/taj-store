@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Роҳид & Дамир — Лоиҳаҳо</title>
+<meta name="description" content="Лоиҳаҳои Роҳид ва Дамир: барномаҳои Android, сайтҳо ва системаҳо — бо акс, видео ва тавсиф.">
+<meta property="og:title" content="Роҳид & Дамир — Лоиҳаҳо">
+<meta property="og:description" content="Барномаҳои Android, сайтҳо ва системаҳо барои мағоза, мактаб ва омӯзиш.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%237a1f2b'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='24' fill='%23f6f1e7'%3ER%26D%3C/text%3E%3C/svg%3E">
+<meta property="og:url" content="https://raw.githack.com/Rohid2009/taj-store/barnomaho/index.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident young makers, direct and warm
+   IDEA: a phone home screen — every project is an app you can open
+   PICTURE: a large phone whose screen holds the projects' app icons
+   COLOUR and TYPE: cobalt field, white paper, sun-yellow accent; Onest, heavy titles
+   LAYOUT: hero (text + phone), filterable grid, team & about, contact; admin behind an animated PIN lock */
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0b0f24);--paper:light-dark(#fff,#141a3a);--ink:light-dark(#0d1233,#eef0ff);--soft:light-dark(#545b80,#a9b0d8);--line:light-dark(#e3e6f2,#252c58);--cobalt:light-dark(#2443ff,#1f33c9);--sun:#ffd23f;--ok:#22c55e;--bad:#ff4d6d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{line-height:1.08;text-wrap:balance;margin:0;font-weight:800}
+h2{font-size:clamp(28px,4.5vw,40px)}
+p{margin:0}
+a{color:inherit}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:14px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;background:var(--cobalt);color:#fff}
+.btn.ghost{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.danger{background:var(--bad);color:#fff}
+.btn:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.lang{display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.lang button{min-height:32px;min-width:38px;padding:0 8px;border:0;border-radius:999px;background:none;color:rgba(255,255,255,.7);font:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:background .25s,color .25s}
+.lang button[aria-pressed=true]{background:linear-gradient(120deg,#7c5cff,#3b82f6);color:#fff}
+@media(max-width:420px){.lang button{min-width:32px;padding:0 6px}.top nav a{padding:10px 5px}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--cobalt);color:#fff;padding-top:env(safe-area-inset-top);transition:background .35s,box-shadow .35s}
+.top.scrolled{background:rgba(27,43,214,.82);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 10px 30px -18px rgba(0,0,40,.6)}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--sun);transform-origin:0 50%;transform:scaleX(0)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;font-size:17px}
+.logo b{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--sun);color:#0d1233;font-size:14px}
+.top nav{margin-inline-start:auto;display:flex;gap:4px;flex-wrap:wrap}
+.top nav a{text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600;font-size:15px}
+.top nav a:hover{background:rgba(255,255,255,.14)}
+@media(max-width:520px){.top nav a{padding:10px 7px;font-size:14px}.logo span{display:none}}
+</style>
+<header class="top" id="top-bar"><div class="prog" id="prog"></div>
+  <div class="wrap">
+    <a class="logo" href="#top"><b>Р&Д</b><span data-t="brand"></span></a>
+    <nav><a href="#projects" data-s="nav.projects">Лоиҳаҳо</a><a href="#contact" data-s="nav.contact">Тамос</a></nav><div class="lang" id="lang" role="group" aria-label="Забон / Язык / Language"></div>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;color:#fff;padding-top:clamp(28px,5vw,72px);overflow:hidden;isolation:isolate;background:radial-gradient(110% 80% at 85% 0%,#5b6cff 0,transparent 55%),linear-gradient(165deg,#2443ff 0%,#1b2fd8 50%,#121c8f 100%)}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);z-index:-1;pointer-events:none}
+.hero::before{width:440px;height:440px;background:#8a3ffc;opacity:.55;left:-140px;bottom:-180px;animation:drift 16s ease-in-out infinite alternate}
+.hero::after{width:380px;height:380px;background:#ffd23f;opacity:.22;right:6%;top:-180px;animation:drift 21s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(70px,-50px) scale(1.18)}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hello{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#0d1233;background:var(--sun);font-size:15px;padding:7px 15px;border-radius:999px;margin-bottom:20px}
+.hello::before{content:"";width:8px;height:8px;border-radius:50%;background:#0d1233;animation:blink 2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-size:clamp(36px,6.2vw,68px);letter-spacing:-.025em;line-height:1.02}
+.hero .lead{font-size:clamp(17px,1.9vw,20px);margin:20px 0 32px;max-width:32em;color:rgba(255,255,255,.8)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.cta .btn{min-height:54px;padding:0 26px;border-radius:16px;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s}
+.cta .main{background:var(--sun);color:#0d1233;box-shadow:0 16px 34px -14px rgba(255,210,63,.75)}
+.cta .main:hover{transform:translateY(-3px);box-shadow:0 22px 40px -14px rgba(255,210,63,.85)}
+.cta .alt{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.cta .alt:hover{background:rgba(255,255,255,.16)}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--d,0) * 110ms + 120ms)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.hero h1 .w>span{display:inline-block;animation:wordUp 1s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--w) * 75ms + 220ms)}
+@keyframes wordUp{from{transform:translateY(115%) rotate(4deg)}}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,40px);margin-top:34px}
+.stats div{display:grid;gap:2px}
+.stats b{font-size:clamp(28px,3.4vw,38px);font-weight:800;line-height:1;letter-spacing:-.02em}
+.stats span{font-size:14px;color:rgba(255,255,255,.72)}
+.phone-wrap{position:relative;display:grid;place-items:center;padding-bottom:clamp(28px,5vw,72px);perspective:1400px}
+.phone-wrap::before{content:"";position:absolute;width:115%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,210,63,.32),rgba(138,63,252,.18) 45%,transparent 68%);top:0;animation:glow 6s ease-in-out infinite}
+@keyframes glow{50%{transform:scale(1.08);opacity:.8}}
+.phone-in{animation:phoneIn 1.1s cubic-bezier(.2,.8,.2,1) .25s backwards}
+@keyframes phoneIn{from{opacity:0;transform:translateY(80px) rotate(6deg) scale(.9)}}
+.float{animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+.phone{position:relative;width:min(310px,78vw);aspect-ratio:9/18.5;border-radius:48px;background:linear-gradient(145deg,#1c2350,#0a0e2b);padding:11px;box-shadow:0 50px 80px -34px rgba(0,0,30,.8),0 0 0 1px rgba(255,255,255,.08),inset 0 0 0 2px #2b3470;transform:rotate(-5deg) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.phone::after{content:"";position:absolute;inset:11px;border-radius:38px;background:linear-gradient(115deg,rgba(255,255,255,.16) 0%,transparent 32%);pointer-events:none}
+.screen{position:relative;height:100%;border-radius:38px;overflow:hidden;padding:50px 16px 16px;background:radial-gradient(80% 50% at 20% 10%,rgba(255,92,141,.45),transparent 70%),radial-gradient(70% 50% at 90% 70%,rgba(255,210,63,.3),transparent 70%),linear-gradient(170deg,#3a52ff,#141c86 75%)}
+.screen::before{content:"";position:absolute;top:12px;left:50%;width:88px;height:24px;margin-left:-44px;border-radius:99px;background:#0a0e2b;z-index:2}
+.clock{color:#fff;text-align:center;font-weight:800;font-size:44px;line-height:1;margin-bottom:4px;letter-spacing:-.02em}
+.date{color:rgba(255,255,255,.75);text-align:center;font-size:13px;margin-bottom:24px}
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 10px}
+.app{display:grid;justify-items:center;gap:6px;background:none;border:0;padding:0;cursor:pointer;color:#fff;font:inherit;animation:pop2 .55s cubic-bezier(.3,1.6,.5,1) backwards;animation-delay:calc(var(--i,0) * 55ms + 800ms)}
+@keyframes pop2{from{opacity:0;transform:scale(.3) translateY(10px)}}
+.app i{display:grid;place-items:center;width:100%;aspect-ratio:1;border-radius:26%;overflow:hidden;box-shadow:0 10px 16px -8px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.app i img{width:100%;height:100%;object-fit:cover}
+.app:hover i{transform:translateY(-4px) scale(1.08)}
+.app:active i{transform:scale(.92)}
+.app svg{width:52%;height:52%}
+.app span{font-size:11px;font-weight:600;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 1px 4px rgba(0,0,0,.3)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{transform:rotate(-3deg)}}
+</style>
+<section class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <p class="hello rise" style="--d:0" data-t="hello"></p>
+      <h1 data-t="title"></h1>
+      <p class="lead rise" style="--d:2" data-t="lead"></p>
+      <div class="cta rise" style="--d:3"><a class="btn main" href="#projects" data-s="cta.projects">Лоиҳаҳоро бинед</a><a class="btn alt" href="#contact" data-s="cta.contact">Тамос гиред</a></div>
+      <div class="stats rise" style="--d:4"><div><b id="nProj">0</b><span data-s="stats.projects">лоиҳа</span></div><div><b id="nTeam">0</b><span data-s="stats.team">барномасоз</span></div></div>
+    </div>
+    <div class="phone-wrap" id="phoneWrap">
+      <div class="phone-in"><div class="float">
+        <div class="phone" id="phone" aria-label="Лоиҳаҳо ҳамчун барномаҳо дар телефон">
+          <div class="screen"><div class="clock" id="clock">9:41</div><div class="date" id="today"></div><div class="apps" id="apps"></div></div>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</section>
+<style>
+.marquee{position:relative;z-index:2;background:var(--sun);color:#0d1233;overflow:hidden;transform:rotate(-1.6deg);margin:-22px -10px 0;padding:14px 0;box-shadow:0 18px 40px -24px rgba(0,0,40,.5)}
+.track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.track span{font-weight:800;font-size:clamp(18px,2.4vw,26px);letter-spacing:-.01em;white-space:nowrap;padding:0 22px;display:inline-flex;align-items:center;gap:22px}
+.track span::after{content:"✦";font-size:.7em;opacity:.55}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marquee:hover .track{animation-play-state:paused}
+</style>
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<style>
+.dots-bg{background-image:radial-gradient(var(--line) 1.2px,transparent 1.2px);background-size:24px 24px;padding-top:clamp(56px,7vw,96px)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.head h2{font-size:clamp(32px,5vw,48px);letter-spacing:-.02em}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button,.filters .chip{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--paper);color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer;box-shadow:inset 0 0 0 1.5px var(--line);transition:background .25s,color .25s,box-shadow .25s,transform .2s;display:inline-flex;align-items:center}
+.filters button:hover{box-shadow:inset 0 0 0 1.5px var(--cobalt)}
+.filters [aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:22px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--paper);border-radius:26px;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 24px 40px -34px rgba(20,30,120,.4);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.card{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px))}
+.card:hover{--ty:-6px;box-shadow:0 0 0 1px var(--line),0 34px 50px -30px rgba(20,30,120,.5)}
+.cover::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,30%),rgba(255,255,255,.42),transparent 60%)}
+.card:hover .cover::before{opacity:1}
+.card .open{display:flex;flex-direction:column;flex:1;text-align:start;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+.cover{position:relative;aspect-ratio:16/11;display:grid;place-items:center;overflow:hidden;width:100%}
+.cover img,.cover video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.cover svg.ico{width:28%;height:auto;filter:drop-shadow(0 12px 18px rgba(0,0,0,.28));transition:transform .6s cubic-bezier(.3,1.5,.5,1)}
+.card:hover .cover img{transform:scale(1.06)}
+.card:hover .cover svg.ico{transform:scale(1.12) rotate(-4deg)}
+.cover::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 12%,rgba(255,255,255,.3),transparent 45%),linear-gradient(180deg,transparent 60%,rgba(0,0,0,.12));pointer-events:none}
+.badge{position:absolute;left:14px;top:14px;z-index:1;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#0d1233}
+.play{position:absolute;right:14px;bottom:14px;z-index:1;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--sun);color:#0d1233}
+.body{padding:20px 20px 12px;display:grid;gap:8px;flex:1;align-content:start;width:100%}
+.body h3{font-size:22px;letter-spacing:-.01em}
+.body p{color:var(--soft);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;padding-top:6px}
+.tags span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:8px;background:var(--bg);color:var(--soft)}
+.cardfoot{padding:4px 20px 20px}
+.cardfoot .order{width:100%;background:var(--bg);color:var(--ink);box-shadow:none;justify-content:space-between;transition:background .25s,color .25s}
+.cardfoot .order::after{content:"→";font-size:18px;transition:transform .25s}
+.cardfoot .order:hover{background:var(--cobalt);color:#fff}
+.cardfoot .order:hover::after{transform:translateX(4px)}
+.order{background:var(--sun);color:#0d1233}
+.btn:active{transform:scale(.97)}
+.js-anim .rv:not(.in){opacity:0}
+.js-anim .rv.in{animation:rise .8s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0) * 90ms)}
+.tools{position:absolute;right:10px;top:10px;z-index:3;display:flex;gap:6px}
+.tools button{width:40px;height:40px;border-radius:12px;border:0;background:rgba(255,255,255,.95);color:#0d1233;font-size:17px;font-weight:800;cursor:pointer;box-shadow:0 6px 14px -6px rgba(0,0,0,.5)}
+.tools button.del.arm{background:var(--bad);color:#fff;width:auto;padding:0 10px;font-size:13px}
+.empty{color:var(--soft);padding:30px 0}
+</style>
+<section class="band dots-bg" id="projects">
+  <div class="wrap">
+    <div class="head">
+      <div class="rv"><h2 data-s="projects.title">Лоиҳаҳо</h2></div>
+      <div class="filters" id="filters" role="group" aria-label="Филтр"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.about{background:var(--paper);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about .txt p{font-size:17px;margin-top:14px;max-width:38em}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px}
+.member{display:grid;gap:14px;justify-items:start;padding:22px;border-radius:24px;background:var(--bg);border:1px solid var(--line);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.member:hover{transform:translateY(-4px)}
+.ava{width:96px;height:96px;border-radius:28px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(140deg,var(--cobalt),#7b2ff7);color:#fff;font-weight:800;font-size:34px}
+.ava img{width:100%;height:100%;object-fit:cover}
+.member b{font-size:20px;display:block}
+.member span{color:var(--soft)}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+
+<style>
+.contact{background:var(--cobalt);color:#fff;text-align:center}
+.contact p{color:rgba(255,255,255,.85);margin:12px auto 26px;max-width:32em;font-size:17px}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.links a{background:#fff;color:#0d1233}
+.links{margin-top:18px}
+.links a{min-height:42px;font-size:15px;background:rgba(255,255,255,.14);color:#fff}
+.cbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px;max-width:1000px;margin:0 auto}
+.cb{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s;display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:20px;background:#fff;color:#0d1233;text-decoration:none;text-align:start;box-shadow:0 18px 30px -20px rgba(0,0,30,.6);transition:transform .2s;border:0;font:inherit;cursor:pointer}
+.cb:hover{transform:translateY(-3px)}
+.cb i{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:16px;color:#fff}
+.cb i svg{width:28px;height:28px}
+.cb b{display:block;font-size:18px}
+.cb span{display:block;font-size:14px;color:#545b80;overflow-wrap:anywhere}
+.cb.wa i{background:#25d366}.cb.ig i{background:radial-gradient(circle at 30% 110%,#ffd23f 0 20%,#ff5c3a 45%,#d6249f 65%,#7b2ff7)}.cb.em i{background:#ea4335}.cb.tg i{background:#229ed9}
+.cb.add{background:rgba(255,255,255,.1);color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.45);border:0}
+.cb.add span{color:rgba(255,255,255,.8)}
+footer{padding:22px max(5vw,16px) calc(22px + env(safe-area-inset-bottom));display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;color:var(--soft);font-size:14px}
+footer button{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:none;color:var(--soft);font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+footer svg{width:15px;height:15px}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2 data-t="contactTitle"></h2>
+    <p data-t="contactText"></p>
+    <div class="cbtns" id="cbtns"></div>
+    <div class="links" id="links"></div>
+  </div>
+</section>
+<footer><span>© <span id="yr"></span> <span data-t="brand"></span></span><button id="adminBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Админ</button></footer>
+
+<!-- Project view -->
+<style>
+.sheet{position:fixed;inset:0;z-index:50;display:none;background:rgba(8,10,30,.62);backdrop-filter:blur(6px);overflow:auto;padding:max(16px,4vh) 12px}
+.sheet.on{display:block;animation:fade .35s}
+.sheet{transition:background-color .4s,backdrop-filter .4s}
+.sheet.closing{background-color:rgba(8,10,30,0);backdrop-filter:blur(0)}
+.sheet.closing .info>*{opacity:0;transition:opacity .2s}
+@keyframes fade{from{opacity:0}}
+.panel{width:min(880px,100%);margin:0 auto;background:var(--paper);border-radius:28px;overflow:hidden;will-change:clip-path}
+.panel.pop{animation:up .55s cubic-bezier(.2,.9,.25,1)}
+.sheet.on .info>*{animation:rise .7s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--k,0) * 70ms + 280ms)}
+.sheet.on .slides>div:first-child>*{animation:zoomOut 1.2s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes zoomOut{from{transform:scale(1.25)}}
+@keyframes up{from{opacity:0;transform:translateY(40px) scale(.97)}}
+.gal{position:relative;background:#0d1233}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slides>*{flex:0 0 100%;min-width:0;scroll-snap-align:center;aspect-ratio:16/10;display:grid;place-items:center;position:relative}
+.slides img,.slides video{width:100%;height:100%;object-fit:contain;background:#0d1233}
+.slides .cover{height:100%;aspect-ratio:auto}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#0d1233;font-size:22px;font-weight:800;cursor:pointer}
+.nav.p{left:10px}.nav.n{right:10px}
+.count{position:absolute;right:12px;bottom:12px;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(13,18,51,.75);color:#fff}
+.x{position:absolute;right:12px;top:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(13,18,51,.75);color:#fff;font-size:22px;cursor:pointer}
+.info{padding:clamp(20px,4vw,34px);display:grid;gap:16px}
+.info .cat{font-weight:700;color:var(--cobalt);font-size:15px}
+.info h3{font-size:clamp(26px,4vw,36px)}
+.info p{font-size:17px;white-space:pre-line}
+.info ul{margin:0;padding-inline-start:20px;display:grid;gap:6px}
+.info h4{font-size:16px;margin-bottom:6px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.note{font-size:14px;color:var(--soft)}
+</style>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="pTitle">
+  <div class="panel">
+    <div class="gal">
+      <button class="x" id="close" aria-label="Пӯшидан">×</button>
+      <div class="slides" id="slides"></div>
+      <button class="nav p" id="prev" aria-label="Пештар">‹</button>
+      <button class="nav n" id="next" aria-label="Баъдӣ">›</button>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="info" id="info"></div>
+  </div>
+</div>
+
+<!-- Lock screen -->
+<style>
+.lock{position:fixed;inset:0;z-index:80;display:none;place-items:center;padding:20px;background:radial-gradient(120% 90% at 50% 0%,#3550ff,#0b1033 70%);color:#fff;overflow:auto}
+.lock.on{display:grid;animation:fade .3s}
+.lock-card{width:min(360px,100%);display:grid;justify-items:center;gap:14px;text-align:center}
+.padlock{width:92px;height:110px;overflow:visible}
+#shackle{transition:transform .55s cubic-bezier(.3,1.6,.5,1);transform-origin:70% 100%;transform-box:fill-box}
+.lock.ok #shackle{transform:translateY(-12px) rotate(28deg)}
+#lockBody{transition:fill .3s}
+.lock.ok #lockBody{fill:var(--ok)}
+.lock.err .padlock{animation:shake .45s}
+.lock h3{font-size:26px}
+.lock .sub{color:rgba(255,255,255,.75);min-height:1.5em}
+.dots{display:flex;gap:14px;justify-content:center;min-height:22px;margin:6px 0}
+.dots i{width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7);transition:background .15s,box-shadow .15s}
+.dots i.f{background:var(--sun);box-shadow:none;animation:pop .25s cubic-bezier(.3,1.8,.5,1)}
+@keyframes pop{from{transform:scale(.3)}}
+.lock.wait .dots i{animation:wave .9s ease-in-out infinite}
+.lock.wait .dots i:nth-child(2){animation-delay:.12s}.lock.wait .dots i:nth-child(3){animation-delay:.24s}.lock.wait .dots i:nth-child(4){animation-delay:.36s}.lock.wait .dots i:nth-child(5){animation-delay:.48s}.lock.wait .dots i:nth-child(6){animation-delay:.6s}
+@keyframes wave{50%{transform:translateY(-10px)}}
+.lock.err .dots{animation:shake .45s}
+.lock.err .dots i{background:var(--bad);box-shadow:none}
+.lock.ok .dots i{background:var(--ok);box-shadow:none;animation:pop .3s}
+@keyframes shake{20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}
+.ring{position:absolute;width:20px;height:20px;border-radius:50%;border:3px solid var(--ok);opacity:0;pointer-events:none}
+.lock.ok .ring{animation:ring .8s ease-out}
+@keyframes ring{0%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(14)}}
+.pad{display:grid;grid-template-columns:repeat(3,72px);gap:14px;justify-content:center;margin-top:8px}
+.pad button{width:72px;height:72px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:26px;font-weight:700;cursor:pointer;transition:background .15s,transform .1s}
+.pad button:active{transform:scale(.92);background:rgba(255,255,255,.28)}
+.pad button.go{background:var(--sun);color:#0d1233}
+.lock .x{position:fixed;top:calc(14px + env(safe-area-inset-top));right:14px}
+</style>
+<div class="lock" id="lock" role="dialog" aria-modal="true" aria-label="Даромадан ба админ">
+  <button class="x" id="lockClose" aria-label="Пӯшидан">×</button>
+  <div class="lock-card">
+    <span class="ring"></span>
+    <svg class="padlock" viewBox="0 0 92 110" aria-hidden="true">
+      <path id="shackle" d="M24 52V34a22 22 0 0 1 44 0v18" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+      <rect id="lockBody" x="8" y="48" width="76" height="58" rx="16" fill="#ffd23f"/>
+      <circle cx="46" cy="72" r="8" fill="#0d1233"/><rect x="42" y="74" width="8" height="16" rx="4" fill="#0d1233"/>
+    </svg>
+    <h3>Ҳолати админ</h3>
+    <p class="sub" id="lockMsg">Паролро ворид кунед</p>
+    <div class="dots" id="dots"></div>
+    <div class="pad" id="pad"></div>
+  </div>
+</div>
+
+<!-- Admin bar + editor -->
+<style>
+.abar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;display:flex;gap:8px;align-items:center;padding:8px;border-radius:20px;background:#0d1233;color:#fff;box-shadow:0 20px 40px -16px rgba(0,0,0,.6);max-width:calc(100vw - 20px);overflow-x:auto;animation:up .4s}
+.abar b{padding:0 8px 0 6px;white-space:nowrap;display:flex;align-items:center;gap:6px;font-size:14px}
+.abar b::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ok)}
+.abar button{flex:none;min-height:42px;padding:0 14px;border-radius:13px;border:0;font:inherit;font-weight:700;font-size:14px;cursor:pointer;background:rgba(255,255,255,.12);color:#fff}
+.abar button.y{background:var(--sun);color:#0d1233}
+body.admin{padding-bottom:90px}
+.ehint{white-space:nowrap;font-size:13px;color:rgba(255,255,255,.75);padding:0 6px}
+body.editing [data-edit]{outline:2px dashed var(--sun);outline-offset:3px;border-radius:6px;cursor:text;min-width:1ch;display:inline-block}
+body.editing p[data-edit],body.editing h1[data-edit],body.editing h2[data-edit],body.editing h3[data-edit],body.editing li[data-edit]{display:block}
+body.editing .member [data-edit],body.editing .cb b[data-edit],body.editing .body p[data-edit]{display:table;margin-bottom:4px}
+body.editing [data-edit]:focus{outline:2px solid var(--sun);background:rgba(255,210,63,.14)}
+body.editing [data-edit]:empty::before{content:"…";opacity:.5}
+body.editing .card:hover{transform:none}
+.ed{position:fixed;inset:0;z-index:60;display:none;background:rgba(8,10,30,.62);overflow:auto;padding:max(16px,3vh) 12px}
+.ed.on{display:block;animation:fade .25s}
+.ed form{width:min(760px,100%);margin:0 auto;background:var(--paper);border-radius:24px;padding:clamp(18px,4vw,30px);display:grid;gap:14px;animation:up .35s}
+.ed h3{font-size:26px}
+.ed label{display:grid;gap:5px;font-weight:700;font-size:15px}
+.ed .hint{font-weight:400;color:var(--soft);font-size:13px}
+.ed input,.ed textarea,.ed select{font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.ed textarea{min-height:90px;resize:vertical}
+.ed input[type=color]{padding:2px;height:46px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.mlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+.mitem{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;background:#0d1233}
+.mitem img,.mitem video{width:100%;height:100%;object-fit:cover}
+.mitem .vt{position:absolute;left:6px;top:6px;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--sun);color:#0d1233}
+.mitem .mt{position:absolute;inset:auto 6px 6px 6px;display:flex;gap:4px;justify-content:space-between}
+.mitem .mt button{width:32px;height:32px;border-radius:9px;border:0;background:rgba(255,255,255,.92);color:#0d1233;font-weight:800;cursor:pointer}
+.mitem .mt button.rm{background:var(--bad);color:#fff}
+.up{position:relative;display:grid;place-items:center;aspect-ratio:1;border-radius:14px;border:2px dashed var(--line);color:var(--soft);font-weight:700;font-size:14px;text-align:center;cursor:pointer;padding:8px}
+.up input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.prog{position:relative;aspect-ratio:1;border-radius:14px;background:var(--bg);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--soft);overflow:hidden;text-align:center;padding:6px}
+.prog i{position:absolute;left:0;bottom:0;height:6px;background:var(--cobalt);transition:width .2s}
+.ed .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;position:sticky;bottom:-1px;background:var(--paper);padding-top:8px}
+.trow{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1fr) 44px;gap:8px;align-items:center}
+.trow .ava{width:72px;height:72px;border-radius:20px;font-size:24px;position:relative;cursor:pointer}
+.trow .ava input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.trow button{width:44px;height:44px;border-radius:12px;border:0;background:var(--bg);color:var(--bad);font-size:20px;cursor:pointer}
+@media(max-width:560px){.trow{grid-template-columns:72px minmax(0,1fr) 44px}.trow input.role{grid-column:2/3}}
+.toast{position:fixed;left:50%;top:calc(76px + env(safe-area-inset-top));transform:translateX(-50%) translateY(-20px);z-index:90;padding:12px 18px;border-radius:14px;background:#0d1233;color:#fff;font-weight:700;opacity:0;pointer-events:none;transition:.25s;max-width:calc(100vw - 24px);text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.toast.bad{background:var(--bad)}
+</style>
+<div class="abar" id="abar" hidden>
+  <b>Админ</b>
+  <button class="y edm" id="eSave" hidden>✓ Нигоҳ доштан</button>
+  <button class="edm" id="eCancel" hidden>Бекор</button>
+  <span class="edm ehint" hidden>Ба ҳар матн пахш кунед ва нависед</span>
+  <button class="y norm" id="eStart">✎ Таҳрири матн</button>
+  <button class="norm" id="aNew">+ Лоиҳаи нав</button>
+  <button class="norm" id="aSite">Матнҳо ва даста</button>
+  <button class="norm" id="aContact">Тамос</button>
+  <button class="norm" id="aQr">QR-код</button>
+  <button class="norm" id="aPin">Иваз кардани парол</button>
+  <button class="norm" id="aOut">Баромадан</button>
+</div>
+<div class="ed" id="ed"><form id="edf" autocomplete="off"></form></div>
+<style>
+.om{position:fixed;inset:0;z-index:70;display:none;place-items:end center;background:rgba(8,10,30,.62);padding:12px}
+.om.on{display:grid;animation:fade .25s}
+.om-panel{width:min(520px,100%);background:var(--cobalt);color:#fff;border-radius:26px;padding:22px 18px calc(18px + env(safe-area-inset-bottom));display:grid;gap:14px;animation:up .35s cubic-bezier(.2,.9,.3,1);max-height:92vh;overflow:auto}
+@media(min-width:700px){.om{place-items:center}}
+.om-panel h3{font-size:24px;padding-inline-end:44px}
+.om-panel .x{position:absolute;top:auto;right:auto;position:relative;justify-self:end;margin:-6px -4px -44px 0}
+.om-sub{color:rgba(255,255,255,.85)}
+.om-list{display:grid;gap:10px}
+.om-msg{font-size:14px;line-height:1.45;background:rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;white-space:pre-line}
+.om-msg b{display:block;font-size:12px;color:var(--sun);margin-bottom:4px}
+.qrbox{background:#fff;border-radius:18px;padding:14px;display:grid;place-items:center;width:min(300px,100%);margin:0 auto}
+.qrbox svg{width:100%;height:auto;display:block}
+.qrurl{text-align:center;font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+</style>
+<div class="om" id="om" role="dialog" aria-modal="true" aria-labelledby="omTitle">
+  <div class="om-panel">
+    <button class="x" id="omClose" aria-label="Пӯшидан">×</button>
+    <h3 id="omTitle"></h3>
+    <p class="om-sub" id="omSub">Бо кадом роҳ навиштан мехоҳед? Пахш кунед — чат бо паёми тайёр кушода мешавад.</p>
+    <div class="om-list" id="omList"></div>
+    <div class="om-msg" id="omMsg"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<style>
+/* THEME: classic — ivory paper, ink, burgundy and gold hairlines, Cormorant Garamond + Lora */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#f6f1e7;--paper:#fffdf8;--ink:#1d1a16;--soft:#6b6356;--line:#e3d9c6;--cobalt:#7a1f2b;--sun:#b08d57;--gold:#b08d57;--wine:#7a1f2b;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--grad:#7a1f2b}
+body{background:#f6f1e7;color:var(--ink);font-family:Lora,Georgia,serif}
+h1,h2,h3,h4,.logo,.stats b,.track span,.body h3,.info h3,.om-panel h3,.cb b{font-family:var(--serif);font-weight:600;letter-spacing:0}
+.top,.top.scrolled{background:rgba(246,241,231,.92);color:var(--ink);backdrop-filter:blur(10px);box-shadow:inset 0 -1px 0 var(--line)}
+.top nav a{font-family:var(--serif);font-size:18px;font-weight:600}
+.top nav a:hover{background:none;color:var(--wine)}
+.logo{font-size:22px}
+.logo b{background:none;color:var(--wine);border:1.5px solid var(--gold);border-radius:50%;font-family:var(--serif);font-style:italic;font-size:15px}
+.prog{background:var(--gold);height:2px}
+.lang{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
+.lang button{color:var(--soft);font-family:Lora,serif;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--wine);color:#fffdf8}
+.hero{background:transparent;color:var(--ink)}
+.hero::before,.hero::after{display:none}
+.hero .wrap::before{display:none}
+.hero .wrap{border-bottom:1px solid var(--line);padding-bottom:clamp(28px,5vw,64px)}
+.hello{background:none;box-shadow:none;color:var(--wine);font-family:var(--serif);font-style:italic;font-size:22px;font-weight:600;padding:0;gap:14px}
+.hello::before{content:"";width:42px;height:1px;border-radius:0;background:var(--gold);box-shadow:none;animation:none}
+.hero h1{color:var(--ink);font-size:clamp(44px,7.4vw,86px);line-height:.98;font-weight:600}
+.hero .lead{color:var(--soft);font-size:clamp(17px,1.8vw,19px);line-height:1.7}
+.cta .btn{border-radius:2px;font-family:Lora,serif;font-weight:600;letter-spacing:.02em;min-height:52px}
+.cta .main{background:var(--wine);color:#fffdf8;box-shadow:none}
+.cta .main:hover{background:#5e1520;box-shadow:none}
+.cta .alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.cta .alt:hover{background:var(--ink);color:#fffdf8}
+.stats{border-top:1px solid var(--line);padding-top:20px}
+.stats b{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--wine);font-size:clamp(38px,4.4vw,52px);font-weight:600}
+.stats span{color:var(--soft);font-style:italic}
+.phone-wrap::before{background:radial-gradient(circle,rgba(176,141,87,.28),transparent 62%)}
+.phone{background:linear-gradient(145deg,#2a2622,#0e0c0a);box-shadow:0 40px 70px -34px rgba(60,40,20,.55),0 0 0 1px #b08d57,inset 0 0 0 2px #3a332b}
+.phone::after{background:linear-gradient(115deg,rgba(255,255,255,.12) 0%,transparent 30%)}
+.screen{background:radial-gradient(70% 45% at 20% 8%,rgba(176,141,87,.45),transparent 70%),linear-gradient(170deg,#5e1520,#2a0b10 80%)}
+.screen::before{background:#0e0c0a}
+.clock{font-family:var(--serif);font-weight:600;font-size:52px}
+.date{font-style:italic}
+.app i{border-radius:22%}
+.marquee{background:var(--ink);color:#f6f1e7;transform:none;margin:0;box-shadow:none;padding:16px 0}
+.track span{font-style:italic;font-weight:500;font-size:clamp(22px,2.8vw,30px)}
+.track span::after{color:var(--gold);opacity:1}
+.dots-bg{background-image:none}
+.head{border-bottom:1px solid var(--line);padding-bottom:18px}
+.head h2{font-size:clamp(40px,6vw,64px);color:var(--ink)}
+.filters{gap:4px}
+.filters button,.filters .chip{background:none;box-shadow:none;border-radius:0;color:var(--soft);font-family:var(--serif);font-size:19px;font-weight:600;padding:0 12px;border-bottom:2px solid transparent}
+.filters button:hover{box-shadow:none;color:var(--ink)}
+.filters [aria-pressed=true]{background:none;color:var(--wine);border-bottom-color:var(--wine)}
+.grid{gap:28px}
+.card{background:var(--paper);border-radius:3px;box-shadow:0 0 0 1px var(--line)}
+.card:hover{box-shadow:0 0 0 1px var(--gold),0 26px 40px -30px rgba(60,40,20,.45)}
+.cover{aspect-ratio:4/3}
+.cover::after{background:linear-gradient(180deg,transparent 55%,rgba(29,26,22,.25))}
+.badge{background:#fffdf8;color:var(--wine);border-radius:0;font-family:var(--serif);font-style:italic;font-size:15px;box-shadow:none;backdrop-filter:none}
+.play{background:var(--ink);color:#f6f1e7;border-radius:0}
+.body{padding:22px 22px 10px}
+.body h3{font-size:28px;color:var(--ink);line-height:1.05}
+.body p{font-size:15px;line-height:1.6}
+.cardfoot{padding:6px 22px 22px}
+.cardfoot .order{background:none;color:var(--wine);box-shadow:none;border-radius:0;padding:0;min-height:40px;justify-content:flex-start;gap:10px;border-top:1px solid var(--line);font-family:var(--serif);font-size:19px;font-style:italic;font-weight:600}
+.cardfoot .order:hover{background:none;color:var(--ink)}
+.order{background:var(--wine);color:#fffdf8;border-radius:2px}
+.tags span{background:transparent;color:var(--soft);border:1px solid var(--line);border-radius:0;font-family:Lora,serif}
+.tools button{background:#fffdf8;color:var(--ink);box-shadow:0 0 0 1px var(--line);border-radius:2px;backdrop-filter:none}
+.contact{background:var(--ink);color:#f6f1e7;box-shadow:none}
+.contact h2{color:#f6f1e7;font-size:clamp(38px,5.5vw,58px)}
+.contact p{color:#c9bfae;font-style:italic}
+.cb{background:transparent;color:#f6f1e7;border-radius:3px;box-shadow:inset 0 0 0 1px rgba(176,141,87,.55);backdrop-filter:none}
+.cb:hover{box-shadow:inset 0 0 0 1px var(--gold);background:rgba(176,141,87,.08)}
+.cb b{font-size:22px}
+.cb span{color:#c9bfae}
+.cb i{border-radius:50%}
+.links a,.links .btn{background:transparent;color:#c9bfae;box-shadow:inset 0 0 0 1px rgba(176,141,87,.45);border-radius:2px}
+footer{background:var(--ink);color:#9b927f;border-top:1px solid rgba(176,141,87,.3)}
+footer button{color:#9b927f;border-color:rgba(176,141,87,.35)}
+.sheet{background:rgba(29,26,22,.55)}
+.panel{background:var(--paper);border-radius:4px;box-shadow:0 0 0 1px var(--line),0 40px 80px -30px rgba(0,0,0,.5)}
+.gal,.slides img,.slides video{background:#1d1a16}
+.info .cat{color:var(--wine);font-family:var(--serif);font-style:italic;font-size:18px}
+.info h3{color:var(--ink);font-size:clamp(34px,5vw,48px)}
+.info h4{font-family:var(--serif);font-size:22px}
+.info p{line-height:1.7}
+.btn{background:var(--wine);border-radius:2px}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.om-panel{background:var(--ink);color:#f6f1e7;border-radius:4px;box-shadow:0 0 0 1px rgba(176,141,87,.4)}
+.om-sub{color:#c9bfae}
+.om-msg{background:rgba(255,255,255,.05);border-radius:2px;font-style:italic}
+.om-msg b{color:var(--gold);font-style:normal}
+.abar{background:var(--ink);border-radius:4px;box-shadow:0 0 0 1px rgba(176,141,87,.4),0 20px 40px -16px rgba(0,0,0,.5)}
+.abar button{border-radius:2px}
+.abar button.y{background:var(--wine);color:#fffdf8}
+.lock{background:radial-gradient(120% 90% at 50% 0%,#5e1520,#1d1a16 70%)}
+#lockBody{fill:#b08d57}
+.pad button{font-family:var(--serif);font-size:30px}
+.pad button.go{background:var(--gold);color:#1d1a16}
+.ed form{border-radius:4px}
+.ed input,.ed textarea,.ed select{border-radius:2px;font-family:Lora,serif}
+:focus-visible{outline-color:var(--gold)}
+</style>
+<script>
+{
+const API = "https://mephmpzjinzywhwzrtsc.supabase.co";
+const KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1lcGhtcHpqaW56eXdod3pydHNjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4Mjc5MTAsImV4cCI6MjExMjQwMzkxMH0.2Wtg7BcdmhZY9rC8cDyZMGf5ZZgXdt8iZx4hAdSRI9o";
+let STATE = {"site":{"brand":"Роҳид & Дамир","hello":"Салом, мо Роҳид ва Дамир","title":"Барномаҳо месозем, ки дар кори воқеӣ ба кор мераванд","lead":"Барномаҳои Android, сайтҳо ва системаҳо барои мағоза, мактаб ва омӯзиш. Дар ин ҷо лоиҳаҳоямонро бо акс, видео ва тавсифи кӯтоҳ мебинед.","stack":["Kotlin","Jetpack Compose","Firebase","Supabase","Next.js","HTML · CSS · JS"],"team":[{"name":"Роҳид Шорасулов","role":"Барномасоз","photo":""},{"name":"Дамир Шарифов","role":"Барномасоз","photo":""}],"about":"Мо ду барномасоз аз Тоҷикистон ҳастем. Барномаҳоеро месозем, ки мушкили одамони гирду атрофамонро ҳал мекунанд: ҳисоби мол дар мағоза, фурӯши онлайн, журнали электронии мактаб, китобҳо барои хонандагон.\nДар Instagram чаллеҷи «30Ruz.Code»-ро пеш мебарем: 30 рӯз — 30 идея — 30 лоиҳа.","contactTitle":"Лоиҳа ё идея доред?","contactText":"Нависед — бо ҳам муҳокима мекунем.","links":[{"label":"GitHub · Rohid2009","href":"https://github.com/Rohid2009"}],"contact":{"whatsapp":"992904466226","instagram":"mr.shorasulov","telegram":"","email":""},"url":"https://raw.githack.com/Rohid2009/taj-store/barnomaho/index.html","orderMsg":"","i18n":{"ru":{"brand":"Рохид & Дамир","hello":"Привет, мы Рохид и Дамир","title":"Создаём приложения, которые работают в реальной жизни","lead":"Приложения для Android, сайты и системы для магазинов, школ и обучения. Здесь — наши проекты с фото, видео и кратким описанием.","contactTitle":"Есть проект или идея?","contactText":"Напишите — обсудим вместе."},"en":{"brand":"Rohid & Damir","hello":"Hi, we're Rohid and Damir","title":"We build apps that work in real life","lead":"Android apps, websites and systems for shops, schools and learning. Here are our projects with photos, videos and short descriptions.","contactTitle":"Have a project or an idea?","contactText":"Write to us and let's discuss it together."}}},"projects":[{"id":"taj-store","title":"TAJ STORE","cat":"web","color":["#1a1a1a","#b8860b"],"icon":"crown","short":"Маркетплейси онлайн бо сервер ва барномаи Android.","desc":"TAJ STORE — маркетплейс, ки дар он фурӯшандагон молашонро мегузоранд ва харидорон фармоиш медиҳанд. Пардохт бо сомонӣ мустақим ба корти фурӯшанда ё нақд анҷом мешавад.","features":["Каталог ва саҳифаи мол","Пардохт ба корти фурӯшанда бо тугмаҳои бонкҳои Тоҷикистон","Санҷиши чек","Забонҳои тоҷикӣ, русӣ ва англисӣ","Барномаи Android (APK)"],"tech":["HTML/CSS/JS","Supabase","Android"],"authors":"","extra":"Дар озмуни вилоятии «Идеяи ман калиди фардо» пешниҳод шудааст.","links":[],"media":[],"i18n":{"ru":{"short":"Онлайн-маркетплейс с сервером и Android-приложением.","desc":"TAJ STORE — маркетплейс, где продавцы размещают товары, а покупатели оформляют заказы. Оплата в сомони — напрямую на карту продавца или наличными.","features":["Каталог и страница товара","Оплата на карту продавца кнопками банков Таджикистана","Проверка чека","Таджикский, русский и английский языки","Android-приложение (APK)"],"extra":"Представлен на областном конкурсе «Идеяи ман калиди фардо» («Моя идея — ключ к будущему»)."},"en":{"short":"Online marketplace with a server and an Android app.","desc":"TAJ STORE is a marketplace where sellers list their goods and buyers place orders. Payment is in somoni, straight to the seller's card or in cash.","features":["Catalog and product pages","Payment to the seller's card via Tajik bank buttons","Receipt check","Tajik, Russian and English","Android app (APK)"],"extra":"Presented at the regional competition “Ideyai man kalidi fardo” (“My idea is the key to tomorrow”)."}}},{"id":"dusti-market","title":"DUSTI MARKET","cat":"android","color":["#ff7a1a","#d6336c"],"icon":"bag","short":"Барномаи Android барои мағозаи онлайн: каталог, фармоиш ва пардохт.","desc":"Барномаи мағозаи онлайн барои Android. Харидор молро интихоб мекунад, миқдорро мегузорад ва фармоиш медиҳад; соҳиби мағоза фармоишҳо ва пардохтҳоро дар панели худ мебинад.","features":["Саҳифаи асосӣ бо акс, ном ва нархи мол","Фармоиш бо рақами Order ID","Пардохт: Алиф, Душанбе Сити, Эсхата","Панели фурӯшанда: илова, таҳрир ва нест кардани мол","Огоҳинома ба фурӯшанда баъди пардохт"],"tech":["Kotlin","Jetpack Compose","Firebase","ML Kit"],"authors":"Роҳид ва Дамир","extra":"","links":[],"media":[],"i18n":{"ru":{"short":"Android-приложение для интернет-магазина: каталог, заказ и оплата.","desc":"Приложение интернет-магазина для Android. Покупатель выбирает товар, указывает количество и оформляет заказ; владелец магазина видит заказы и оплаты в своей панели.","features":["Главная страница с фото, названием и ценой товара","Заказ с номером Order ID","Оплата: Алиф, Душанбе Сити, Эсхата","Панель продавца: добавление, редактирование и удаление товаров","Уведомление продавцу после оплаты"],"authors":"Рохид и Дамир"},"en":{"short":"Android app for an online store: catalog, orders and payment.","desc":"An online store app for Android. The buyer picks a product, sets the quantity and places an order; the store owner sees orders and payments in their own panel.","features":["Home page with product photo, name and price","Orders with an Order ID","Payment: Alif, Dushanbe City, Eskhata","Seller panel: add, edit and delete products","Notification to the seller after payment"],"authors":"Rohid & Damir"}}},{"id":"anbor-pro","title":"Анбор PRO","cat":"android","color":["#0f9d58","#0b6e4f"],"icon":"box","short":"Ҳисоби мол, фурӯш ва фоида барои мағозаи либос ва косметика.","desc":"Барнома ҷои дафтари анборро мегирад. Фурӯшанда коди 4-рақамаи молро мезанад — нарх, миқдор ва ном пайдо мешавад, ҷамъ худкор ҳисоб мешавад ва боқимонда кам мешавад.","features":["Фурӯш бо коди 4-рақама","Фоидаи рӯзона, моҳона ва солона","Қоидаи таҳфиф: аз нархи харид паст фурӯхтан намешавад","Андоза ва ранг дар як код, мӯҳлати косметика","Ҳимоя бо PIN: корманд ва соҳиб","Бе интернет кор мекунад"],"tech":["Android","Offline"],"authors":"","extra":"","links":[],"media":[],"i18n":{"ru":{"short":"Учёт товаров, продаж и прибыли для магазина одежды и косметики.","desc":"Приложение заменяет складскую тетрадь. Продавец вводит 4-значный код товара — появляются цена, количество и название, сумма считается автоматически, а остаток уменьшается.","features":["Продажа по 4-значному коду","Прибыль за день, месяц и год","Правило скидки: нельзя продать дешевле закупочной цены","Размер и цвет в одном коде, срок годности косметики","Защита PIN-кодом: сотрудник и владелец","Работает без интернета"]},"en":{"title":"Anbor PRO","short":"Stock, sales and profit tracking for a clothing and cosmetics store.","desc":"The app replaces the paper stock book. The seller types a product's 4-digit code: price, quantity and name appear, the total is calculated automatically and the stock goes down.","features":["Sales by 4-digit code","Daily, monthly and yearly profit","Discount rule: can't sell below the purchase price","Size and color in one code, cosmetics expiry dates","PIN protection: employee and owner","Works offline"]}}},{"id":"portali-maorif","title":"Портали муосири маориф","cat":"web","color":["#2443ff","#6a5cff"],"icon":"cap","short":"Журнали электронии мактаб барои омӯзгор, волид ва мудир.","desc":"Журнали электронӣ барои МТМУ №12. Ҳар корбар бо нақши худ ворид мешавад: омӯзгор баҳо мегузорад, волид баҳои фарзандашро мебинад, мудир ҳисоботи мактабро.","features":["Нақшҳо: омӯзгор, волид, мутахассис, мудир","Интерфейс бо забони тоҷикӣ","Сервер дар Supabase","Версияи Android (APK)"],"tech":["Next.js","TypeScript","Supabase","Tailwind"],"authors":"","extra":"","links":[],"media":[],"i18n":{"ru":{"title":"Современный образовательный портал","short":"Электронный журнал школы для учителя, родителя и директора.","desc":"Электронный журнал для МТМУ №12. Каждый входит со своей ролью: учитель ставит оценки, родитель видит оценки ребёнка, директор — отчёты школы.","features":["Роли: учитель, родитель, специалист, директор","Интерфейс на таджикском языке","Сервер на Supabase","Версия для Android (APK)"]},"en":{"title":"Modern Education Portal","short":"A school e-journal for teachers, parents and the principal.","desc":"An electronic journal for School No. 12. Everyone signs in with their role: teachers give grades, parents see their child's grades, the principal sees school reports.","features":["Roles: teacher, parent, specialist, principal","Tajik-language interface","Server on Supabase","Android version (APK)"]}}},{"id":"phonebackup","title":"PhoneBackup","cat":"android","color":["#00a3c4","#1a73e8"],"icon":"cloud","short":"«Флешкаи электронӣ»: файлҳои телефон ба Google Drive.","desc":"Бо аккаунти Google ворид мешавед ва ҳар файли телефонро ба Google Drive-и худатон мебаред. Баъд аслашро нест карда, ҷой холӣ мекунед ва ҳар вақт барқарор мекунед.","features":["Воридшавӣ бо Google","Бор кардани ҳар гуна файл","Рӯйхат, барқарор ва нест кардан","Нишон додани истифодаи 15 ГБ-и ройгон"],"tech":["Kotlin","Google Drive API","GitHub Actions"],"authors":"","extra":"","links":[],"media":[],"i18n":{"ru":{"short":"«Электронная флешка»: файлы с телефона в Google Drive.","desc":"Входите через аккаунт Google и переносите любые файлы с телефона в свой Google Drive. Затем удаляете оригинал, освобождая место, и в любой момент восстанавливаете.","features":["Вход через Google","Загрузка любых файлов","Список, восстановление и удаление","Показ использования бесплатных 15 ГБ"]},"en":{"short":"An “electronic flash drive”: phone files to Google Drive.","desc":"Sign in with your Google account and move any file from your phone to your own Google Drive. Then delete the original to free up space and restore it any time.","features":["Google sign-in","Upload any file","List, restore and delete","Shows usage of the free 15 GB"]}}},{"id":"kitobkhona","title":"Китобхона","cat":"edu","color":["#8e44ad","#c0392b"],"icon":"books","short":"Китобҳои PDF барои синфҳои 8–11 дар телефон.","desc":"Барнома китобҳои дарсиро аз рӯи синф ҷудо мекунад. Аз менюи се-хата синфро интихоб мекунед ва китобҳо худкор пайдо мешаванд; варақҳо бо кашидани ангушт иваз мешаванд.","features":["Синфҳои 8, 9, 10 ва 11","Гузаштани саҳифа бо кашидан","Китобҳо бори аввал худкор ҷойгир мешаванд"],"tech":["Android","PDF"],"authors":"","extra":"","links":[],"media":[],"i18n":{"ru":{"title":"Библиотека","short":"PDF-учебники для 8–11 классов в телефоне.","desc":"Приложение сортирует учебники по классам. В меню из трёх полосок выбираете класс — и книги появляются автоматически; страницы листаются свайпом.","features":["8, 9, 10 и 11 классы","Перелистывание свайпом","Книги размещаются автоматически при первом запуске"]},"en":{"title":"Library","short":"PDF textbooks for grades 8–11 on your phone.","desc":"The app sorts textbooks by grade. Pick a grade in the three-line menu and the books appear automatically; pages turn with a swipe.","features":["Grades 8, 9, 10 and 11","Swipe to turn pages","Books are set up automatically on first launch"]}}},{"id":"python-master","title":"PYTHON MASTER","cat":"edu","color":["#3572a5","#c9a227"],"icon":"code","short":"Китоби дарсии Python ва барномаи китоб бо се забон.","desc":"Силсилаи китобҳои дарсӣ: ҷилди 1 — «Python аз сифр то асосҳои барномасозӣ», 15 боб. Ҳамчун барномаи Android низ: варақҳо мисли китоби воқеӣ гардонда мешаванд.","features":["15 боб барои навомӯзон","Тоҷикӣ, русӣ ва англисӣ бо як тугма","Аниматсияи гардондани варақ","Саҳифаҳои ранги коғаз"],"tech":["Python","Android"],"authors":"","extra":"","links":[],"media":[],"i18n":{"ru":{"short":"Учебник по Python и приложение-книга на трёх языках.","desc":"Серия учебников: том 1 — «Python с нуля до основ программирования», 15 глав. Также как приложение для Android: страницы перелистываются, как в настоящей книге.","features":["15 глав для начинающих","Таджикский, русский и английский одной кнопкой","Анимация перелистывания страниц","Страницы цвета бумаги"]},"en":{"short":"A Python textbook and a book app in three languages.","desc":"A textbook series: volume 1, “Python from zero to programming basics”, 15 chapters. Also an Android app whose pages turn like a real book.","features":["15 chapters for beginners","Tajik, Russian and English with one button","Page-turn animation","Paper-colored pages"]}}},{"id":"food-store","title":"Мағозаи озуқаворӣ","cat":"android","color":["#e67e22","#27ae60"],"icon":"basket","short":"Фармоиши хӯрокворӣ ва хӯроки чорво бо панели админ.","desc":"Мизоҷ мол, нарх ва сифатро мебинад ва фармоиш медиҳад. Админ молро бо акс илова мекунад, нархро иваз мекунад ва суроға ва рақами мизоҷро мебинад.","features":["Харид бо вазн","Миқдор дар анбор ва «Тамом шуд»","Ҳолати фармоиш ва нархи расонидан","Фиристодан ба WhatsApp ва Telegram"],"tech":["HTML/CSS/JS","Firebase"],"authors":"","extra":"","links":[],"media":[],"i18n":{"ru":{"title":"Продуктовый магазин","short":"Заказ продуктов и корма для животных с панелью администратора.","desc":"Клиент видит товар, цену и качество и оформляет заказ. Администратор добавляет товары с фото, меняет цены и видит адрес и номер клиента.","features":["Покупка на вес","Остаток на складе и «Закончилось»","Статус заказа и стоимость доставки","Отправка в WhatsApp и Telegram"]},"en":{"title":"Grocery Store","short":"Ordering groceries and animal feed, with an admin panel.","desc":"Customers see the product, price and quality and place an order. The admin adds products with photos, changes prices and sees the customer's address and phone number.","features":["Buy by weight","Stock levels and “Sold out”","Order status and delivery cost","Sending to WhatsApp and Telegram"]}}},{"id":"cat-museum","title":"Музейи Гурба","cat":"game","color":["#ff5c8d","#7b2ff7"],"icon":"cat","short":"Бозии 3D: бо гурба аз музей гаштан.","desc":"Бозии сеченака, ки дар он гурбаро бо джойстик идора карда, толорҳои музейро тамошо мекунед.","features":["Олами 3D","Идоракунӣ бо джойстик"],"tech":["3D"],"authors":"","extra":"","links":[],"media":[],"i18n":{"ru":{"title":"Музей кота","short":"3D-игра: прогулка по музею в роли кота.","desc":"Трёхмерная игра, в которой вы управляете котом с помощью джойстика и осматриваете залы музея.","features":["3D-мир","Управление джойстиком"]},"en":{"title":"Cat Museum","short":"A 3D game: explore a museum as a cat.","desc":"A 3D game where you control a cat with a joystick and explore the museum halls.","features":["3D world","Joystick controls"]}}},{"id":"30ruz-code","title":"30Ruz.Code","cat":"edu","color":["#0d1233","#2443ff"],"icon":"thirty","short":"30 рӯз — 30 идея — 30 лоиҳа аз коментҳои Instagram.","desc":"Ҳар рӯз аз коментҳо як идея интихоб мешавад ва ҳамон рӯз барнома ё сайт сохта, видеояш дар Instagram гузошта мешавад.","features":["Ҳар рӯз як лоиҳаи нав","Идеяҳо аз тамошобинон"],"tech":["Instagram"],"authors":"Роҳид ва Дамир","extra":"","links":[{"label":"Instagram","href":"https://instagram.com/mr.shorasulov"}],"media":[],"i18n":{"ru":{"short":"30 дней — 30 идей — 30 проектов из комментариев в Instagram.","desc":"Каждый день из комментариев выбирается одна идея, и в тот же день создаётся приложение или сайт, а видео публикуется в Instagram.","features":["Каждый день — новый проект","Идеи от зрителей"],"authors":"Рохид и Дамир"},"en":{"short":"30 days, 30 ideas, 30 projects from Instagram comments.","desc":"Every day one idea is picked from the comments, and an app or website is built that same day, with a video posted on Instagram.","features":["A new project every day","Ideas from viewers"],"authors":"Rohid & Damir"}}}],"pinLength":4};
+const MAX_FILE = 50 * 1024 * 1024;
+let pin = null;
+
+const CATS = [["android","Android"],["web","Веб"],["edu","Таълим"],["game","Бозӣ"],["other","Дигар"]];
+const catName = k => (CATS.find(c => c[0] === k) || ["", "Лоиҳа"])[1];
+const ICONS = {
+  crown:'<path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/><path d="M5 19h14"/>',
+  bag:'<path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+  box:'<path d="M3 7.5l9-4.5 9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5l9 4.5 9-4.5M12 12v9"/>',
+  cap:'<path d="M2 9.5L12 4l10 5.5L12 15z"/><path d="M6 12v5c3.5 2.5 8.5 2.5 12 0v-5M22 9.5V15"/>',
+  cloud:'<path d="M7 19a5 5 0 1 1 1.2-9.9A6 6 0 0 1 19.5 11 4 4 0 0 1 18 19z"/><path d="M12 17v-6M9 13.5l3-3 3 3"/>',
+  code:'<path d="M4 4h11a3 3 0 0 1 3 3v14H7a3 3 0 0 1-3-3z"/><path d="M9.5 10l-2 2.5 2 2.5M12.5 10l2 2.5-2 2.5"/>',
+  books:'<path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16 5.2l3.6-1 3 14.6-3.6 1z"/>',
+  basket:'<path d="M3 10h18l-2 10H5z"/><path d="M8 10l3-6M16 10l-3-6M9 14v3M15 14v3"/>',
+  cat:'<path d="M5 20V9.5L3.5 3.5 8.5 7h7l5-3.5L19 9.5V20z"/><circle cx="9.5" cy="13" r=".9" fill="#fff"/><circle cx="14.5" cy="13" r=".9" fill="#fff"/><path d="M11 16.5h2"/>',
+  thirty:'<text x="12" y="16.5" text-anchor="middle" font-size="11" font-weight="800" fill="#fff" stroke="none" font-family="Onest,sans-serif">30</text><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/>',
+  phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
+  game:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="16" cy="11.5" r="1" fill="#fff"/><circle cx="18" cy="13.5" r="1" fill="#fff"/>',
+  star:'<path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/>'
+};
+const ICON_NAMES = {crown:"Тоҷ",bag:"Халта",box:"Қуттӣ",cap:"Мактаб",cloud:"Абр",code:"Код",books:"Китобҳо",basket:"Сабад",cat:"Гурба",thirty:"30",phone:"Телефон",globe:"Сайт",game:"Бозӣ",star:"Ситора"};
+
+const CICONS = {
+  wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>',
+  ig:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>',
+  em:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>',
+  tg:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.3 2.9 11.5c-1.3.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.8.8s.6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.8-1.3-1.5zM9.8 14.6l-.4 4-1.4-4.6L18.4 7.4z"/></svg>'
+};
+const ig = v => { let s = String(v || "").trim(); const m = s.match(/instagram\.com\/([A-Za-z0-9._]+)/i); if (m) s = m[1]; s = s.replace(/^@/, ""); return /^[A-Za-z0-9._]{1,30}$/.test(s) ? s : ""; };
+const tgu = v => { let s = String(v || "").trim(); const m = s.match(/t\.me\/([A-Za-z0-9_]+)/i); if (m) s = m[1]; s = s.replace(/^@/, ""); return /^[A-Za-z0-9_]{4,32}$/.test(s) ? s : ""; };
+const waDigits = v => { const d = String(v || "").replace(/\D/g, ""); return d.length >= 9 && d.length <= 15 ? d : ""; };
+const mail = v => { const s = String(v || "").trim(); return /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(s) ? s : ""; };
+const tgTarget = c => {
+  const u = tgu(c.telegram); if (u) return {path: u, label: "@" + u};
+  const p = waDigits(c.telegram) || waDigits(c.whatsapp); if (p) return {path: "+" + p, label: fmtPhone(p)};
+  return null;
+};
+const fmtPhone = d => d.startsWith("992") && d.length === 12 ? `+992 ${d.slice(3, 5)} ${d.slice(5, 8)} ${d.slice(8, 10)} ${d.slice(10)}` : "+" + d;
+function contactItems(c) {
+  c = c || {};
+  const out = [];
+  const w = waDigits(c.whatsapp); if (w) out.push({k: "wa", name: "WhatsApp", sub: fmtPhone(w), href: `https://wa.me/${w}?text=${encodeURIComponent(U("hello.wa"))}`});
+  const i = ig(c.instagram); if (i) out.push({k: "ig", name: "Instagram", sub: "@" + i, href: `https://instagram.com/${i}`});
+  const t = tgTarget(c); if (t) out.push({k: "tg", name: "Telegram", sub: t.label, href: `https://t.me/${t.path}`});
+  const e = mail(c.email); if (e) out.push({k: "em", name: "Почта", sub: e, href: `mailto:${e}`});
+  return out;
+}
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => { const s = String(u || ""); return /^https:\/\//i.test(s) || /^\/_blob\/[A-Za-z0-9_-]+$/.test(s) ? s : ""; };
+const $ = s => document.querySelector(s);
+const icon = (k, cls = "") => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[k] || ICONS.star}</svg>`;
+const color = c => /^#[0-9a-f]{6}$/i.test(c || "") ? c : "#2443ff";
+const grad = p => `background:linear-gradient(140deg,${color(p.color?.[0])},${color(p.color?.[1])})`;
+const initials = n => String(n || "?").trim().split(/\s+/).map(w => w[0]).slice(0, 2).join("").toUpperCase();
+const ss = {get(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }, del(k) { try { sessionStorage.removeItem(k); } catch (e) {} }};
+
+let site = STATE.site, projects = STATE.projects.slice(), admin = false, filter = "all";
+const DICT = {
+  ru: {"nav.projects":"Проекты","nav.contact":"Контакты","cta.projects":"Смотреть проекты","cta.contact":"Связаться","stats.projects":"проектов","stats.team":"разработчика","projects.title":"Проекты","card.video":"▶ Видео","empty":"Пока нет проектов.","sheet.features":"Возможности","sheet.copy":"Скопировать ссылку на проект","order.btn":"Заказать","c.wa":"WhatsApp","c.ig":"Instagram","c.tg":"Telegram","c.em":"Почта","cat:all":"Все","cat:android":"Android","cat:web":"Веб","cat:edu":"Обучение","cat:game":"Игры","cat:other":"Другое","order.sub":"Где вам удобнее написать? Нажмите — откроется чат с готовым сообщением.","order.msgLabel":"Готовое сообщение","order.auto":"Сообщение вставится само","order.igsub":"Сообщение перейдёт в чат. Если не появится — вставьте его","order.none":"Контакты пока не указаны","order.copied":"Сообщение тоже скопировано: если его нет в чате — вставьте","order.subject":"Заказ: ","order.msg":"Здравствуйте! Я увидел проект «{p}» на вашем сайте и хочу заказать похожее приложение. Можем обсудить?","copied":"Скопировано!","hello.wa":"Здравствуйте! Я увидел ваш сайт."},
+  en: {"nav.projects":"Projects","nav.contact":"Contact","cta.projects":"See projects","cta.contact":"Get in touch","stats.projects":"projects","stats.team":"developers","projects.title":"Projects","card.video":"▶ Video","empty":"No projects yet.","sheet.features":"Features","sheet.copy":"Copy project link","order.btn":"Order","c.wa":"WhatsApp","c.ig":"Instagram","c.tg":"Telegram","c.em":"Email","cat:all":"All","cat:android":"Android","cat:web":"Web","cat:edu":"Learning","cat:game":"Games","cat:other":"Other","order.sub":"Where would you like to write? Tap one and a chat opens with a ready message.","order.msgLabel":"Ready message","order.auto":"The message is filled in for you","order.igsub":"The message goes to the chat. If it doesn't appear, paste it","order.none":"Contacts haven't been added yet","order.copied":"The message was also copied: if it isn't in the chat, paste it","order.subject":"Order: ","order.msg":"Hi! I saw the “{p}” project on your website and I'd like to order a similar app. Can we discuss it?","copied":"Copied!","hello.wa":"Hi! I saw your website."}
+};
+const TJ = {"order.sub":"Бо кадом роҳ навиштан мехоҳед? Пахш кунед — чат бо паёми тайёр кушода мешавад.","order.msgLabel":"Паёми тайёр","order.auto":"Паём худкор навишта мешавад","order.igsub":"Паём ба чат мегузарад. Агар напайдо шавад — часпонед (paste)","order.none":"Тамос ҳоло гузошта нашудааст","order.copied":"Паём нусха ҳам шуд: агар дар чат напайдо шавад, часпонед","order.subject":"Фармоиш: ","copied":"Нусха шуд!","hello.wa":"Салом! Сайти шуморо дидам."};
+let lang = (() => { try { const l = localStorage.getItem("rd-lang"); return (l === "tj" || DICT[l]) ? l : "tj"; } catch (e) { return "tj"; } })();
+const U = k => lang === "tj" ? TJ[k] : DICT[lang][k];
+const L = (p, f) => (lang !== "tj" && p.i18n?.[lang]?.[f]) || p[f];
+const LF = p => (lang !== "tj" && p.i18n?.[lang]?.features?.length) ? p.i18n[lang].features : (p.features || []);
+const S = f => (lang !== "tj" && site.i18n?.[lang]?.[f]) || site[f];
+
+
+/* ---------- toast ---------- */
+let tt;
+function toast(msg, bad = false) {
+  const t = $("#toast"); t.textContent = msg; t.className = "toast on" + (bad ? " bad" : "");
+  clearTimeout(tt); tt = setTimeout(() => t.className = "toast", 3200);
+}
+
+/* ---------- saving: the page republishes itself with the new data ---------- */
+const H = {apikey: KEY, Authorization: "Bearer " + KEY};
+async function api(action, body = {}) {
+  let r;
+  try { r = await fetch(`${API}/functions/v1/admin`, {method: "POST", headers: {...H, "Content-Type": "application/json"}, body: JSON.stringify({action, pin, ...body})}); }
+  catch (e) { throw fail("offline"); }
+  let j = {}; try { j = await r.json(); } catch (e) {}
+  if (!r.ok || !j.ok) throw fail(j.error || "server");
+  return j;
+}
+async function load() {
+  try {
+    const r = await fetch(`${API}/rest/v1/settings?select=value&key=eq.state`, {headers: H});
+    if (!r.ok) return;
+    const rows = await r.json(), v = rows[0]?.value;
+    if (!v?.site || !Array.isArray(v.projects) || editing) return;
+    STATE = v; site = v.site; projects = v.projects.slice(); render();
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id && id !== "admin" && projects.some(p => p.id === id) && !sheet.classList.contains("on")) open(id);
+  } catch (e) {}
+}
+const ERR = {
+  offline: "Интернет нест ё сервер ҷавоб надод",
+  bad_pin: "Парол нодуруст",
+  locked: "5 бор хато шуд. 15 дақиқа интизор шавед",
+  server: "Хатои сервер. Каме баъд боз кӯшиш кунед",
+  too_big: "Маълумот хеле калон аст",
+  upload: "Файл бор нашуд",
+  big: "Файл аз 50 МБ калон аст. Видеоро фишурда кунед ва боз бор кунед",
+  type: "Ин навъи файл қабул намешавад. Акс: JPG, PNG, WebP, GIF. Видео: MP4 ё WebM",
+  short_pin: "Парол бояд 4–12 рақам бошад",
+  mismatch: "Паролҳо мувофиқ нестанд"
+};
+const errMsg = e => ERR[e.code] || "Хато: " + (e.code || e.message || "номаълум");
+const fail = code => Object.assign(new Error(code), {code});
+
+async function save(next) {
+  const flash = next.flash, state = {...STATE, ...next};
+  delete state.flash; delete state.pinHash;
+  await api("save_state", {state});
+  STATE = state; site = state.site; projects = state.projects.slice(); render();
+  if (flash) toast(flash);
+}
+
+/* ---------- render ---------- */
+const PT = (() => { const d = document.createElement("div"); try { d.contentEditable = "plaintext-only"; } catch (e) {} return d.contentEditable === "plaintext-only"; })();
+let editing = false, pending = {};
+const T = (k, def) => { const o = STATE.texts || {}; if (lang === "tj") return o[k] || def; return o[lang + ":" + k] || DICT[lang][k] || def; };
+const E = (key, multi) => editing ? ` data-edit="${esc(key)}"${multi ? " data-multi" : ""} contenteditable="${PT ? "plaintext-only" : "true"}" spellcheck="false"` : "";
+const catLabel = k => T("cat:" + k, k === "all" ? "Ҳама" : catName(k));
+const orderBtn = p => editing
+  ? `<span class="btn order"${E("s:order.btn")}>${esc(T("order.btn", "Фармоиш додан"))}</span>`
+  : `<button class="btn order" data-order="${esc(p.id)}">${esc(T("order.btn", "Фармоиш додан"))}</button>`;
+function coverHTML(p, badge) {
+  const media = p.media || [];
+  const first = media.find(m => m.type === "img" && safeUrl(m.src));
+  const hasVid = media.some(m => m.type === "video");
+  return `<div class="cover" style="${grad(p)}">${first ? `<img src="${esc(first.src)}" alt="" loading="lazy">` : icon(p.icon, "ico")}${badge ? `<span class="badge"${E("s:cat:" + p.cat)}>${esc(catLabel(p.cat))}</span>` : ""}${badge && hasVid ? `<span class="play"${E("s:card.video")}>${esc(T("card.video", "▶ Видео"))}</span>` : ""}</div>`;
+}
+const motionOK = !matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window;
+if (motionOK) document.documentElement.classList.add("js-anim");
+const io = motionOK ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin: "0px 0px -6% 0px"}) : null;
+function reveal() {
+  document.querySelectorAll(".rv:not(.in)").forEach(el => io ? io.observe(el) : el.classList.add("in"));
+}
+function render() {
+  document.querySelectorAll("[data-t]").forEach(el => {
+    const txt = S(el.dataset.t) || "";
+    if (el.tagName === "H1" && !editing && motionOK) {
+      if (el.dataset.split !== txt) { el.innerHTML = txt.split(/\s+/).filter(Boolean).map((w, i) => `<span class="w"><span style="--w:${i}">${esc(w)}</span></span>`).join(" "); el.dataset.split = txt; }
+    } else { el.textContent = txt; delete el.dataset.split; }
+    if (editing) setEdit(el, "site:" + el.dataset.t); else clearEdit(el);
+  });
+  const names = projects.map(p => `<span>${esc(L(p, "title"))}</span>`).join("");
+  $("#track").innerHTML = names + names;
+  if (counted) { $("#nProj").textContent = projects.length; $("#nTeam").textContent = (site.team || []).length; }
+  document.querySelectorAll("[data-s]").forEach(el => {
+    if (el.dataset.def === undefined) el.dataset.def = el.textContent;
+    el.textContent = T(el.dataset.s, el.dataset.def);
+    if (editing) setEdit(el, "s:" + el.dataset.s); else clearEdit(el);
+  });
+  $("#apps").innerHTML = projects.slice(0, 16).map((p, n) => {
+    const img = (p.media || []).find(m => m.type === "img" && safeUrl(m.src));
+    return `<button class="app" style="--i:${n}" data-open="${esc(p.id)}" aria-label="${esc(L(p, "title"))}"><i style="${grad(p)}">${img ? `<img src="${esc(img.src)}" alt="">` : icon(p.icon)}</i><span>${esc(L(p, "title"))}</span></button>`;
+  }).join("");
+  const used = new Set(projects.map(p => p.cat));
+  if (filter !== "all" && !used.has(filter)) filter = "all";
+  const chipTag = editing ? "span" : "button";
+  $("#filters").innerHTML = ["all", ...CATS.map(c => c[0]).filter(k => used.has(k))]
+    .map(k => `<${chipTag} data-f="${k}" aria-pressed="${k === filter}"${editing ? ' class="chip"' : ""}${E("s:cat:" + k)}>${esc(catLabel(k))}</${chipTag}>`).join("");
+  const list = projects.filter(p => filter === "all" || p.cat === filter);
+  const openTag = editing ? "div" : "button";
+  $("#grid").innerHTML = list.length ? list.map((p, n) => `
+    <article class="card rv" style="--i:${n % 3}">
+      ${admin && !editing ? `<div class="tools"><button data-ed="${esc(p.id)}" aria-label="Таҳрир">✎</button><button data-mv="-1" data-id="${esc(p.id)}" aria-label="Боло">↑</button><button data-mv="1" data-id="${esc(p.id)}" aria-label="Поён">↓</button><button class="del" data-del="${esc(p.id)}" aria-label="Нест кардан">🗑</button></div>` : ""}
+      <${openTag} class="open" data-open="${esc(p.id)}">${coverHTML(p, true)}<div class="body"><h3${E("p:" + p.id + ":title")}>${esc(L(p, "title"))}</h3><p${E("p:" + p.id + ":short")}>${esc(L(p, "short"))}</p></div></${openTag}>
+      <div class="cardfoot">${orderBtn(p)}</div>
+    </article>`).join("") : `<p class="empty"${E("s:empty")}>${esc(T("empty", "Ҳоло лоиҳа нест."))}</p>`;
+  const items = contactItems(site.contact);
+  const have = new Set(items.map(x => x.k));
+  const missing = admin && !editing ? [["wa", "WhatsApp"], ["ig", "Instagram"], ["tg", "Telegram"], ["em", "Почта"]].filter(([k]) => !have.has(k)) : [];
+  const cTag = editing ? "div" : "a";
+  $("#cbtns").innerHTML = items.map((x, n) => `<${cTag} class="cb ${x.k} rv" style="--i:${n}"${editing ? "" : ` href="${esc(x.href)}" target="_blank" rel="noopener"`}><i>${CICONS[x.k]}</i><div><b${E("s:c." + x.k)}>${esc(T("c." + x.k, x.name))}</b><span>${esc(x.sub)}</span></div></${cTag}>`).join("")
+    + missing.map(([k, n]) => `<button type="button" class="cb add" data-contact><i style="background:rgba(255,255,255,.15)">${CICONS[k]}</i><div><b>+ ${n}</b><span>Дар админ илова кунед</span></div></button>`).join("");
+  $("#links").innerHTML = (site.links || []).filter(l => safeUrl(l.href)).map((l, i) => editing
+    ? `<span class="btn"${E("link:" + i)}>${esc(l.label)}</span>`
+    : `<a class="btn" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("");
+  if (editing) applyPending(document);
+  reveal();
+}
+function setEdit(el, key) { el.dataset.edit = key; el.contentEditable = PT ? "plaintext-only" : "true"; el.spellcheck = false; }
+function clearEdit(el) { delete el.dataset.edit; el.removeAttribute("contenteditable"); }
+function applyPending(root) {
+  root.querySelectorAll("[data-edit]").forEach(el => { const k = el.dataset.edit; if (k in pending && el !== document.activeElement) el.innerText = pending[k]; });
+}
+/* phone tilt */
+if (motionOK && matchMedia("(pointer: fine)").matches) {
+  const pw = $("#phoneWrap"), ph = $("#phone");
+  pw.addEventListener("pointermove", e => {
+    const r = pw.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    ph.style.setProperty("--ry", (x * 16).toFixed(2) + "deg"); ph.style.setProperty("--rx", (-y * 12).toFixed(2) + "deg");
+  });
+  pw.addEventListener("pointerleave", () => { ph.style.setProperty("--ry", "0deg"); ph.style.setProperty("--rx", "0deg"); });
+}
+
+/* counters */
+let counted = false;
+function countUp() {
+  const targets = [[$("#nProj"), projects.length], [$("#nTeam"), (site.team || []).length]];
+  if (!motionOK) { targets.forEach(([el, n]) => el.textContent = n); counted = true; return; }
+  const t0 = performance.now(), dur = 1400;
+  const tick = t => {
+    const k = Math.min(1, (t - t0) / dur), ease = 1 - Math.pow(1 - k, 3);
+    targets.forEach(([el, n]) => el.textContent = Math.round(n * ease));
+    if (k < 1) requestAnimationFrame(tick); else counted = true;
+  };
+  setTimeout(() => requestAnimationFrame(tick), 700);
+}
+
+/* header on scroll */
+const bar = $("#top-bar"), prog = $("#prog");
+let ticking = false;
+addEventListener("scroll", () => {
+  if (ticking) return; ticking = true;
+  requestAnimationFrame(() => {
+    const h = document.documentElement, max = h.scrollHeight - innerHeight;
+    prog.style.transform = `scaleX(${max > 0 ? Math.min(1, scrollY / max) : 0})`;
+    bar.classList.toggle("scrolled", scrollY > 30);
+    ticking = false;
+  });
+}, {passive: true});
+
+/* card tilt + shine */
+if (motionOK && matchMedia("(pointer: fine)").matches) {
+  const grid = $("#grid");
+  grid.addEventListener("pointermove", e => {
+    if (editing) return;
+    const c = e.target.closest(".card"); if (!c) return;
+    const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    c.style.setProperty("--ry", ((x - .5) * 8).toFixed(2) + "deg");
+    c.style.setProperty("--rx", ((.5 - y) * 6).toFixed(2) + "deg");
+    const cv = c.querySelector(".cover"); if (cv) { const cr = cv.getBoundingClientRect(); cv.style.setProperty("--mx", (e.clientX - cr.left) + "px"); cv.style.setProperty("--my", (e.clientY - cr.top) + "px"); }
+  });
+  grid.addEventListener("pointerout", e => {
+    const c = e.target.closest(".card"); if (!c || c.contains(e.relatedTarget)) return;
+    c.style.setProperty("--rx", "0deg"); c.style.setProperty("--ry", "0deg");
+  });
+}
+
+/* clock */
+const now = new Date();
+const MONTHS = ["январ","феврал","март","апрел","май","июн","июл","август","сентябр","октябр","ноябр","декабр"];
+$("#clock").textContent = now.toLocaleTimeString("ru-RU", {hour: "2-digit", minute: "2-digit"});
+function drawDate() { $("#today").textContent = lang === "tj" ? `${now.getDate()} ${MONTHS[now.getMonth()]}` : now.toLocaleDateString(lang === "ru" ? "ru-RU" : "en-US", {day: "numeric", month: "long"}); }
+drawDate();
+
+/* language switch */
+function drawLang() {
+  $("#lang").innerHTML = Object.entries({tj: "TJ", ru: "RU", en: "EN"}).map(([k, n]) => `<button type="button" data-l="${k}" aria-pressed="${k === lang}">${n}</button>`).join("");
+  document.documentElement.lang = lang === "tj" ? "tg" : lang;
+}
+$("#lang").addEventListener("click", e => {
+  const b = e.target.closest("[data-l]"); if (!b || b.dataset.l === lang) return;
+  if (editing) { toast("Аввал таҳрирро нигоҳ доред ё бекор кунед", true); return; }
+  lang = b.dataset.l; try { localStorage.setItem("rd-lang", lang); } catch (err) {}
+  drawLang(); drawDate(); render();
+  if (sheet.classList.contains("on")) { const id = decodeURIComponent(location.hash.slice(1)); if (id) open(id); }
+});
+drawLang();
+$("#yr").textContent = now.getFullYear();
+
+/* ---------- project view ---------- */
+const sheet = $("#sheet"), slides = $("#slides");
+let lastFocus = null;
+function open(id, src) {
+  const p = projects.find(x => x.id === id); if (!p) return;
+  lastFocus = document.activeElement;
+  const media = (p.media || []).filter(m => safeUrl(m.src));
+  slides.innerHTML = media.length ? media.map(m => m.type === "video"
+      ? `<div><video src="${esc(m.src)}" controls playsinline preload="metadata"></video></div>`
+      : `<div><img src="${esc(m.src)}" alt="${esc(L(p, "title"))}"></div>`).join("")
+    : `<div>${coverHTML(p, false)}</div>`;
+  $("#prev").hidden = $("#next").hidden = $("#count").hidden = media.length < 2;
+  const links = (p.links || []).filter(l => safeUrl(l.href));
+  $("#info").innerHTML = `
+    <span class="cat"><span${E("s:cat:" + p.cat)}>${esc(catLabel(p.cat))}</span>${L(p, "authors") || editing ? ` · <span${E("p:" + p.id + ":authors")}>${esc(L(p, "authors"))}</span>` : ""}</span>
+    <h3 id="pTitle"${E("p:" + p.id + ":title")}>${esc(L(p, "title"))}</h3>
+    <p${E("p:" + p.id + ":desc", true)}>${esc(L(p, "desc"))}</p>
+    ${LF(p).length ? `<div><h4${E("s:sheet.features")}>${esc(T("sheet.features", "Имкониятҳо"))}</h4><ul>${LF(p).map((f, i) => `<li${E("pf:" + p.id + ":" + i)}>${esc(f)}</li>`).join("")}</ul></div>` : ""}
+    ${L(p, "extra") || editing ? `<p class="note"${E("p:" + p.id + ":extra")}>${esc(L(p, "extra"))}</p>` : ""}
+    <div class="tags">${(p.tech || []).map((t, i) => `<span${E("pt:" + p.id + ":" + i)}>${esc(t)}</span>`).join("")}</div>
+    <div class="acts">${orderBtn(p)}${links.map(l => `<a class="btn" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}${editing ? `<span class="btn ghost"${E("s:sheet.copy")}>${esc(T("sheet.copy", "Нусхаи пайванди лоиҳа"))}</span>` : `<button class="btn ghost" id="copy">${esc(T("sheet.copy", "Нусхаи пайванди лоиҳа"))}</button>`}</div>`;
+  [...$("#info").children].forEach((c, k) => c.style.setProperty("--k", k));
+  if (editing) applyPending($("#info"));
+  if (!editing)   $("#copy").addEventListener("click", async ev => {
+    const url = location.href.split("#")[0] + "#" + p.id;
+    try { await navigator.clipboard.writeText(url); ev.target.textContent = U("copied"); } catch (err) { ev.target.textContent = url; }
+  });
+  clearTimeout(closeT); sheet.classList.remove("closing");
+  sheet.classList.add("on"); document.body.style.overflow = "hidden";
+  sheet.scrollTop = 0; slides.scrollLeft = 0; updateCount();
+  openSrc = src && src.isConnected ? src : null;
+  expand(openSrc);
+  $("#close").focus();
+  if (location.hash !== "#" + p.id) history.replaceState(null, "", "#" + p.id);
+}
+let openSrc = null, closeT;
+const panel = sheet.querySelector(".panel");
+function insetFor(el) {
+  const r = el.getBoundingClientRect(), p = panel.getBoundingClientRect();
+  const v = [r.top - p.top, p.right - r.right, p.bottom - r.bottom, r.left - p.left].map(n => Math.max(0, Math.round(n)) + "px");
+  return `inset(${v.join(" ")} round 24px)`;
+}
+function expand(src) {
+  panel.classList.remove("pop"); panel.style.transition = "none"; panel.style.clipPath = "";
+  if (!motionOK || !src) { void panel.offsetWidth; panel.classList.add("pop"); return; }
+  panel.style.clipPath = insetFor(src);
+  void panel.offsetWidth;
+  panel.style.transition = "clip-path .7s cubic-bezier(.2,.85,.15,1)";
+  panel.style.clipPath = "inset(0px 0px 0px 0px round 28px)";
+}
+function closeSheet() {
+  slides.querySelectorAll("video").forEach(v => v.pause());
+  history.replaceState(null, "", location.pathname + location.search);
+  const finish = () => {
+    sheet.classList.remove("on", "closing"); document.body.style.overflow = "";
+    panel.style.transition = "none"; panel.style.clipPath = ""; panel.classList.remove("pop");
+    if (lastFocus && lastFocus.isConnected) lastFocus.focus({preventScroll: true});
+  };
+  if (motionOK && openSrc && openSrc.isConnected) {
+    sheet.classList.add("closing");
+    panel.style.transition = "clip-path .45s cubic-bezier(.55,0,.75,.2)";
+    panel.style.clipPath = insetFor(openSrc);
+    closeT = setTimeout(finish, 430);
+  } else finish();
+}
+function updateCount() {
+  const total = slides.children.length, i = Math.round(slides.scrollLeft / Math.max(slides.clientWidth, 1));
+  $("#count").textContent = `${Math.min(i + 1, total)} / ${total}`;
+}
+const step = d => slides.scrollTo({left: slides.scrollLeft + d * slides.clientWidth, behavior: "smooth"});
+slides.addEventListener("scroll", updateCount, {passive: true});
+$("#prev").addEventListener("click", () => step(-1));
+$("#next").addEventListener("click", () => step(1));
+$("#close").addEventListener("click", closeSheet);
+sheet.addEventListener("click", e => { if (e.target === sheet) closeSheet(); });
+
+/* ---------- lock screen ---------- */
+const lock = $("#lock"), dots = $("#dots");
+let entry = "", busy = false, fails = 0, lockedUntil = 0;
+const pinLen = () => Math.min(Math.max(+STATE.pinLength || 4, 4), 12);
+$("#pad").innerHTML = ["1","2","3","4","5","6","7","8","9","⌫","0","✓"].map(k =>
+  `<button type="button" data-k="${k}" class="${k === "✓" ? "go" : ""}" aria-label="${k === "⌫" ? "Пок кардан" : k === "✓" ? "Даромадан" : k}">${k}</button>`).join("");
+function drawDots() {
+  const n = Math.max(pinLen(), entry.length);
+  dots.innerHTML = Array.from({length: n}, (_, i) => `<i class="${i < entry.length ? "f" : ""}"></i>`).join("");
+}
+function openLock() {
+  if (admin) { toast("Шумо аллакай дар ҳолати админ ҳастед"); return; }
+  entry = ""; lock.className = "lock on"; $("#lockMsg").textContent = "Паролро ворид кунед"; drawDots();
+  document.body.style.overflow = "hidden";
+}
+function closeLock() { lock.className = "lock"; document.body.style.overflow = ""; if (location.hash === "#admin") history.replaceState(null, "", location.pathname); }
+async function submitPin() {
+  if (busy || !entry) return;
+  busy = true; lock.classList.add("wait"); $("#lockMsg").textContent = "Санҷиш…";
+  pin = entry;
+  try {
+    await Promise.all([api("verify"), new Promise(r => setTimeout(r, 600))]);
+    lock.classList.remove("wait"); lock.classList.add("ok"); $("#lockMsg").textContent = "Хуш омадед!";
+    setTimeout(() => { closeLock(); enterAdmin(true); busy = false; }, 950);
+  } catch (e) {
+    pin = null; lock.classList.remove("wait"); lock.classList.add("err"); $("#lockMsg").textContent = errMsg(e);
+    setTimeout(() => { lock.classList.remove("err"); entry = ""; drawDots(); busy = false; }, 800);
+  }
+}
+function key(k) {
+  if (busy) return;
+  if (k === "⌫") entry = entry.slice(0, -1);
+  else if (k === "✓") return submitPin();
+  else if (/^\d$/.test(k) && entry.length < 12) entry += k;
+  drawDots();
+  if (entry.length === pinLen()) setTimeout(submitPin, 180);
+}
+$("#pad").addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (b) key(b.dataset.k); });
+$("#lockClose").addEventListener("click", closeLock);
+$("#adminBtn").addEventListener("click", openLock);
+
+/* ---------- admin mode ---------- */
+function enterAdmin(fresh) {
+  admin = true;
+  document.body.classList.add("admin"); $("#abar").hidden = false; render();
+  if (fresh) toast("Ҳолати админ фаъол шуд");
+}
+function leaveAdmin() { if (editing) stopEditing(); admin = false; pin = null; document.body.classList.remove("admin"); $("#abar").hidden = true; render(); toast("Аз ҳолати админ баромадед"); }
+$("#aOut").addEventListener("click", leaveAdmin);
+$("#aNew").addEventListener("click", () => editProject(null));
+$("#aSite").addEventListener("click", editSite);
+$("#aPin").addEventListener("click", editPin);
+
+/* media upload */
+async function shrinkImage(file) {
+  if (!/^image\/(jpeg|png|webp)$/.test(file.type) || file.size < 400 * 1024) return file;
+  try {
+    const bmp = await createImageBitmap(file);
+    const k = Math.min(1, 1800 / Math.max(bmp.width, bmp.height));
+    const c = document.createElement("canvas"); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+    c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+    const blob = await new Promise(r => c.toBlob(r, "image/jpeg", .85));
+    return blob || file;
+  } catch (e) { return file; }
+}
+const OK_TYPES = /^(image\/(jpeg|png|webp|gif)|video\/(mp4|webm))$/;
+async function upload(file, folder) {
+  if (!OK_TYPES.test(file.type)) throw fail("type");
+  const isVid = file.type.startsWith("video/");
+  const blob = isVid ? file : await shrinkImage(file);
+  if (blob.size > MAX_FILE) throw fail("big");
+  const u = await api("upload_url", {folder, name: isVid ? file.name : "photo.jpg"});
+  await new Promise((res, rej) => {
+    const fd = new FormData(); fd.append("cacheControl", "31536000"); fd.append("", blob, isVid ? file.name : "photo.jpg");
+    const x = new XMLHttpRequest();
+    x.open("PUT", u.signedUrl);
+    x.setRequestHeader("apikey", KEY); x.setRequestHeader("x-upsert", "false");
+    x.onload = () => x.status < 300 ? res() : rej(fail("upload"));
+    x.onerror = () => rej(fail("offline"));
+    x.send(fd);
+  });
+  return {type: isVid ? "video" : "img", src: u.publicUrl, path: u.path};
+}
+async function dropAssets(paths) {
+  for (const path of paths) { if (path) { try { await api("delete_media", {path}); } catch (e) {} } }
+}
+
+/* editor shell */
+const ed = $("#ed"), edf = $("#edf");
+let edCleanup = null;
+function showEditor(html, onSubmit, cleanup) {
+  edf.innerHTML = html; edf.onclick = null; edf.oninput = null; ed.classList.add("on"); document.body.style.overflow = "hidden";
+  edCleanup = cleanup || null;
+  edf.onsubmit = async e => {
+    e.preventDefault();
+    const btn = edf.querySelector("[type=submit]"); btn.disabled = true; const old = btn.textContent; btn.textContent = "Нигоҳ дошта истодааст…";
+    try { await onSubmit(); edCleanup = null; hideEditor(); }
+    catch (err) { toast(errMsg(err), true); if (err.code === "bad_pin" || err.code === "locked") { hideEditor(); leaveAdmin(); } }
+    finally { btn.disabled = false; btn.textContent = old; }
+  };
+  edf.querySelector("[data-cancel]").onclick = () => { if (edCleanup) edCleanup(); hideEditor(); };
+  const f = edf.querySelector("input,textarea"); if (f) f.focus();
+}
+function hideEditor() { ed.classList.remove("on"); document.body.style.overflow = ""; edf.innerHTML = ""; }
+const lines = s => String(s || "").split("\n").map(x => x.trim()).filter(Boolean);
+const commas = s => String(s || "").split(",").map(x => x.trim()).filter(Boolean);
+const linksToText = ls => (ls || []).map(l => `${l.label} | ${l.href}`).join("\n");
+const textToLinks = s => lines(s).map(l => { const [a, ...b] = l.split("|"); const href = (b.join("|").trim() || a.trim()); return {label: (b.length ? a.trim() : href), href}; }).filter(l => /^https:\/\//i.test(l.href));
+
+/* project editor */
+function editProject(id) {
+  const old = id ? projects.find(p => p.id === id) : null;
+  const p = old ? JSON.parse(JSON.stringify(old)) : {id: "p-" + Date.now().toString(36), title: "", cat: "android", color: ["#2443ff", "#7b2ff7"], icon: "phone", short: "", desc: "", features: [], tech: [], authors: "", extra: "", links: [], media: []};
+  p.media = p.media || [];
+  const fresh = [], removed = [];
+  const html = `
+    <h3>${old ? "Таҳрири лоиҳа" : "Лоиҳаи нав"}</h3>
+    <label>Ном<input name="title" required maxlength="80" value="${esc(p.title)}"></label>
+    <div class="two">
+      <label>Бахш<select name="cat">${CATS.map(([k, n]) => `<option value="${k}" ${p.cat === k ? "selected" : ""}>${n}</option>`).join("")}</select></label>
+      <label>Муаллифон <span class="hint">масалан: Роҳид ва Дамир</span><input name="authors" maxlength="80" value="${esc(p.authors)}"></label>
+    </div>
+    <label>Тавсифи кӯтоҳ <span class="hint">дар корт нишон дода мешавад</span><input name="short" maxlength="160" value="${esc(p.short)}"></label>
+    <label>Тавсифи пурра<textarea name="desc" maxlength="3000">${esc(p.desc)}</textarea></label>
+    <label>Имкониятҳо <span class="hint">ҳар сатр як имконият</span><textarea name="features">${esc((p.features || []).join("\n"))}</textarea></label>
+    <label>Технологияҳо <span class="hint">бо вергул</span><input name="tech" value="${esc((p.tech || []).join(", "))}"></label>
+    <label>Эзоҳ <span class="hint">масалан озмун ё мукофот</span><input name="extra" maxlength="200" value="${esc(p.extra)}"></label>
+    <label>Пайвандҳо <span class="hint">ҳар сатр: Ном | https://…</span><textarea name="links" placeholder="GitHub | https://github.com/…">${esc(linksToText(p.links))}</textarea></label>
+    <div class="two">
+      <label>Ранги 1<input type="color" name="c1" value="${esc(color(p.color?.[0]))}"></label>
+      <label>Ранги 2<input type="color" name="c2" value="${esc(color(p.color?.[1]))}"></label>
+      <label>Иконка<select name="icon">${Object.keys(ICONS).map(k => `<option value="${k}" ${p.icon === k ? "selected" : ""}>${ICON_NAMES[k]}</option>`).join("")}</select></label>
+    </div>
+    <div><b>Акс ва видео</b> <span class="hint">Акси аввал муқова мешавад. Видео: MP4 ё WebM, то 50 МБ.</span></div>
+    <div class="mlist" id="mlist"></div>
+    <div class="row"><button type="button" class="btn ghost" data-cancel>Бекор</button><button type="submit" class="btn">Нигоҳ доштан</button></div>`;
+  function drawMedia() {
+    const list = $("#mlist"); if (!list) return;
+    list.innerHTML = p.media.map((m, i) => `
+      <div class="mitem">${m.type === "video" ? `<video src="${esc(safeUrl(m.src))}" muted preload="metadata"></video><span class="vt">Видео</span>` : `<img src="${esc(safeUrl(m.src))}" alt="">`}
+        <div class="mt"><button type="button" data-mi="${i}" data-d="-1" aria-label="Чап">‹</button><button type="button" class="rm" data-mr="${i}" aria-label="Нест">×</button><button type="button" data-mi="${i}" data-d="1" aria-label="Рост">›</button></div></div>`).join("")
+      + `<label class="up">+ Акс / видео<input type="file" accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm" multiple id="mfile"></label>`;
+    $("#mfile").onchange = async ev => {
+      const files = [...ev.target.files]; ev.target.value = "";
+      for (const file of files) {
+        const ph = document.createElement("div"); ph.className = "prog"; ph.innerHTML = `<span>Бор шуда истодааст…<br>${esc(file.name.slice(0, 30))}</span><i style="width:100%;animation:wave 1s infinite"></i>`;
+        list.insertBefore(ph, list.lastElementChild);
+        try { const m = await upload(file, p.id); p.media.push(m); fresh.push(m.path); }
+        catch (e) { toast(errMsg(e), true); }
+        ph.remove();
+      }
+      drawMedia();
+    };
+  }
+  showEditor(html, async () => {
+    const f = edf.elements;
+    const next = {...p, title: f.title.value.trim(), cat: f.cat.value, authors: f.authors.value.trim(), short: f.short.value.trim(), desc: f.desc.value.trim(),
+      features: lines(f.features.value), tech: commas(f.tech.value), extra: f.extra.value.trim(), links: textToLinks(f.links.value),
+      color: [f.c1.value, f.c2.value], icon: f.icon.value, media: p.media};
+    const list = projects.slice(); const i = list.findIndex(x => x.id === next.id);
+    if (i >= 0) list[i] = next; else list.push(next);
+    await save({projects: list, flash: old ? "Лоиҳа нигоҳ дошта шуд" : "Лоиҳаи нав илова шуд"});
+    dropAssets(removed);
+  }, () => dropAssets(fresh));
+  edf.onclick = e => {
+    const mv = e.target.closest("[data-mi]"), rm = e.target.closest("[data-mr]");
+    if (mv) { const i = +mv.dataset.mi, j = i + +mv.dataset.d; if (j >= 0 && j < p.media.length) { [p.media[i], p.media[j]] = [p.media[j], p.media[i]]; drawMedia(); } }
+    if (rm) { const [m] = p.media.splice(+rm.dataset.mr, 1); if (m?.path) removed.push(m.path); drawMedia(); }
+  };
+  drawMedia();
+}
+
+/* site editor */
+function editSite() {
+  const s = JSON.parse(JSON.stringify(site));
+  s.team = s.team || [];
+  const freshT = [];
+  const html = `
+    <h3>Матнҳо ва даста</h3>
+    <label>Номи сайт<input name="brand" maxlength="60" value="${esc(s.brand)}"></label>
+    <label>Саломи боло<input name="hello" maxlength="80" value="${esc(s.hello)}"></label>
+    <label>Сарлавҳа<input name="title" maxlength="120" value="${esc(s.title)}"></label>
+    <label>Матни зери сарлавҳа<textarea name="lead" maxlength="400">${esc(s.lead)}</textarea></label>
+    <div><b>Даста</b> <span class="hint">шумораи онҳо дар боло ҳамчун «барномасоз» нишон дода мешавад</span></div>
+    <div id="tlist" style="display:grid;gap:10px"></div>
+    <button type="button" class="btn ghost" id="tadd" style="justify-self:start">+ Иловаи узв</button>
+    <label>Сарлавҳаи тамос<input name="contactTitle" maxlength="80" value="${esc(s.contactTitle)}"></label>
+    <label>Матни тамос<input name="contactText" maxlength="200" value="${esc(s.contactText)}"></label>
+    <p class="hint">WhatsApp, Instagram, Telegram ва почтаро дар тугмаи «Тамос» ворид кунед.</p>
+    <label>Пайвандҳои дигар <span class="hint">масалан GitHub. Ҳар сатр: Ном | https://…</span><textarea name="links">${esc(linksToText(s.links))}</textarea></label>
+    <div class="row"><button type="button" class="btn ghost" data-cancel>Бекор</button><button type="submit" class="btn">Нигоҳ доштан</button></div>`;
+  function drawTeam() {
+    $("#tlist").innerHTML = s.team.map((m, i) => `
+      <div class="trow">
+        <label class="ava" aria-label="Акс">${safeUrl(m.photo) ? `<img src="${esc(m.photo)}" alt="">` : esc(initials(m.name))}<input type="file" accept="image/jpeg,image/png,image/webp" data-tp="${i}"></label>
+        <input data-tn="${i}" placeholder="Ном" value="${esc(m.name)}">
+        <input class="role" data-tr="${i}" placeholder="Вазифа" value="${esc(m.role)}">
+        <button type="button" data-tx="${i}" aria-label="Нест кардан">×</button>
+      </div>`).join("");
+  }
+  showEditor(html, async () => {
+    const f = edf.elements;
+    const next = {...s, brand: f.brand.value.trim(), hello: f.hello.value.trim(), title: f.title.value.trim(), lead: f.lead.value.trim(),
+      contactTitle: f.contactTitle.value.trim(), contactText: f.contactText.value.trim(),
+      links: textToLinks(f.links.value), team: s.team.filter(m => m.name.trim())};
+    await save({site: next, flash: "Матнҳо нигоҳ дошта шуданд"});
+  }, () => dropAssets(freshT));
+  drawTeam();
+  $("#tadd").onclick = () => { s.team.push({name: "", role: "", photo: ""}); drawTeam(); };
+  $("#tlist").addEventListener("input", e => {
+    const t = e.target;
+    if (t.dataset.tn) s.team[+t.dataset.tn].name = t.value;
+    if (t.dataset.tr) s.team[+t.dataset.tr].role = t.value;
+  });
+  $("#tlist").addEventListener("click", e => { const x = e.target.closest("[data-tx]"); if (x) { s.team.splice(+x.dataset.tx, 1); drawTeam(); } });
+  $("#tlist").addEventListener("change", async e => {
+    const t = e.target; if (!t.dataset.tp) return;
+    const file = t.files[0]; if (!file) return;
+    toast("Акс бор шуда истодааст…");
+    try { const m = await upload(file, "team"); s.team[+t.dataset.tp].photo = m.src; freshT.push(m.path); drawTeam(); toast("Акс бор шуд"); }
+    catch (err) { toast(errMsg(err), true); }
+  });
+}
+
+/* contact editor */
+function editContact() {
+  const c = {...(site.contact || {})};
+  showEditor(`
+    <h3>Тамос</h3>
+    <p class="hint" style="font-size:15px">Ҳар чизе ки пур кунед, дар сайт ҳамчун тугма пайдо мешавад. Бинанда тугмаро пахш кунад — худи WhatsApp, Instagram, Telegram ё почта кушода мешавад. Майдони холӣ нишон дода намешавад.</p>
+    <label>WhatsApp <span class="hint">рақам бо коди кишвар, масалан 992 90 123 45 67</span><input name="wa" inputmode="tel" maxlength="24" value="${esc(c.whatsapp)}" placeholder="992901234567"></label>
+    <p class="hint" id="waOk"></p>
+    <label>Instagram <span class="hint">номи аккаунт ё пайванд</span><input name="ig" maxlength="80" value="${esc(c.instagram)}" placeholder="mr.shorasulov ё https://instagram.com/…"></label>
+    <p class="hint" id="igOk"></p>
+    <label>Telegram <span class="hint">номи корбар (@name) ё рақам. Агар холӣ бошад, рақами WhatsApp истифода мешавад</span><input name="tg" maxlength="80" value="${esc(c.telegram)}" placeholder="@username"></label>
+    <p class="hint" id="tgOk"></p>
+    <label>Почта (email) <span class="hint">ихтиёрӣ</span><input name="em" type="email" maxlength="120" value="${esc(c.email)}" placeholder="name@gmail.com"></label>
+    <p class="hint" id="emOk"></p>
+    <label>Паёми тайёр барои фармоиш <span class="hint">{лоиҳа} худкор ба номи ҳамон лоиҳа иваз мешавад</span><textarea name="om" maxlength="600">${esc(site.orderMsg || DEFAULT_ORDER_MSG)}</textarea></label>
+    <div class="row"><button type="button" class="btn ghost" data-cancel>Бекор</button><button type="submit" class="btn">Нигоҳ доштан</button></div>`,
+  async () => {
+    const f = edf.elements;
+    const raw = {wa: f.wa.value, ig: f.ig.value, tg: f.tg.value, em: f.em.value};
+    if (raw.wa.trim() && !waDigits(raw.wa)) throw fail("bad_wa");
+    if (raw.ig.trim() && !ig(raw.ig)) throw fail("bad_ig");
+    if (raw.tg.trim() && !tgu(raw.tg) && !waDigits(raw.tg)) throw fail("bad_tg");
+    if (raw.em.trim() && !mail(raw.em)) throw fail("bad_em");
+    const contact = {whatsapp: waDigits(raw.wa), instagram: ig(raw.ig), telegram: tgu(raw.tg) || (waDigits(raw.tg) ? "+" + waDigits(raw.tg) : ""), email: mail(raw.em)};
+    const om = f.om.value.trim();
+    await save({site: {...site, contact, orderMsg: om && om !== DEFAULT_ORDER_MSG ? om : ""}, flash: "Тамос нигоҳ дошта шуд"});
+  });
+  const show = () => {
+    const f = edf.elements; if (!f.wa) return;
+    const w = waDigits(f.wa.value), i = ig(f.ig.value), e = mail(f.em.value);
+    const tt = tgTarget({telegram: f.tg.value, whatsapp: f.wa.value}), t = tt ? tt.path : "";
+    $("#waOk").textContent = f.wa.value.trim() ? (w ? "✓ Тугма мекушояд: wa.me/" + w : "Рақам нодуруст аст") : "";
+    $("#igOk").textContent = f.ig.value.trim() ? (i ? "✓ Тугма мекушояд: instagram.com/" + i : "Номи аккаунт нодуруст аст") : "";
+    const tgBad = f.tg.value.trim() && !tgu(f.tg.value) && !waDigits(f.tg.value);
+    $("#tgOk").textContent = tgBad ? "Номи корбар ё рақам нодуруст аст" : t ? "✓ Тугма мекушояд: t.me/" + t + (f.tg.value.trim() ? "" : " (рақами WhatsApp)") : "";
+    $("#emOk").textContent = f.em.value.trim() ? (e ? "✓ Почта: " + e : "Почта нодуруст аст") : "";
+  };
+  edf.oninput = show; show();
+}
+ERR.bad_wa = "Рақами WhatsApp нодуруст аст. Бо коди кишвар нависед, масалан 992901234567";
+ERR.bad_ig = "Номи Instagram нодуруст аст";
+ERR.bad_tg = "Номи Telegram нодуруст аст";
+ERR.bad_em = "Почта нодуруст аст";
+$("#aContact").addEventListener("click", editContact);
+document.addEventListener("click", e => { if (e.target.closest("[data-contact]")) editContact(); });
+
+/* inline text editing */
+function startEditing() {
+  editing = true; pending = {};
+  document.body.classList.add("editing");
+  document.querySelectorAll("#abar .norm").forEach(b => b.hidden = true);
+  document.querySelectorAll("#abar .edm").forEach(b => b.hidden = false);
+  render();
+  if (sheet.classList.contains("on")) { const id = location.hash.slice(1); if (id) open(decodeURIComponent(id)); }
+  toast("Ба ҳар матн пахш кунед ва нависед. Баъд «Нигоҳ доштан»");
+}
+function stopEditing() {
+  editing = false; pending = {};
+  document.body.classList.remove("editing");
+  document.querySelectorAll("#abar .norm").forEach(b => b.hidden = false);
+  document.querySelectorAll("#abar .edm").forEach(b => b.hidden = true);
+  render();
+  if (sheet.classList.contains("on")) { const id = location.hash.slice(1); if (id) open(decodeURIComponent(id)); }
+}
+document.addEventListener("input", e => {
+  const el = e.target.closest?.("[data-edit]"); if (!el || !editing) return;
+  const k = el.dataset.edit; pending[k] = el.innerText;
+  document.querySelectorAll("[data-edit]").forEach(o => { if (o !== el && o.dataset.edit === k) o.innerText = pending[k]; });
+});
+document.addEventListener("click", e => {
+  if (!editing) return;
+  const el = e.target.closest("[data-edit]");
+  if (el) { e.preventDefault(); e.stopPropagation(); }
+}, true);
+document.addEventListener("keydown", e => {
+  const el = e.target.closest?.("[data-edit]"); if (!el) return;
+  if (e.key === "Enter" && !el.hasAttribute("data-multi")) { e.preventDefault(); el.blur(); }
+  e.stopPropagation();
+}, true);
+document.addEventListener("paste", e => {
+  const el = e.target.closest?.("[data-edit]"); if (!el || PT) return;
+  e.preventDefault(); document.execCommand("insertText", false, (e.clipboardData || window.clipboardData).getData("text"));
+}, true);
+const tr = o => { o.i18n = o.i18n || {}; o.i18n[lang] = o.i18n[lang] || {}; return o.i18n[lang]; };
+async function saveEditing() {
+  const texts = {...(STATE.texts || {})};
+  const s = JSON.parse(JSON.stringify(site)), list = JSON.parse(JSON.stringify(projects));
+  const about = String(s.about || "").split("\n").filter(Boolean);
+  const clean = v => String(v).replace(/ /g, " ").trim();
+  let n = 0;
+  for (const [key, raw] of Object.entries(pending)) {
+    const v = clean(raw), parts = key.split(":"); n++;
+    if (parts[0] === "s") { const k = (lang === "tj" ? "" : lang + ":") + parts.slice(1).join(":"); if (v) texts[k] = v; else delete texts[k]; }
+    else if (parts[0] === "site") { if (lang === "tj") s[parts[1]] = v; else tr(s)[parts[1]] = v; }
+    else if (parts[0] === "about") about[+parts[1]] = v;
+    else if (parts[0] === "stack") { s.stack = s.stack || []; s.stack[+parts[1]] = v; }
+    else if (parts[0] === "team") { const m = s.team?.[+parts[1]]; if (m) m[parts[2]] = v; }
+    else if (parts[0] === "link") { const l = s.links?.[+parts[1]]; if (l && v) l.label = v; }
+    else {
+      const p = list.find(x => x.id === parts[1]); if (!p) continue;
+      const val = parts[2] === "desc" ? String(raw).replace(/\u00a0/g, " ").trim() : v;
+      if (parts[0] === "p") { if (lang === "tj") p[parts[2]] = val; else tr(p)[parts[2]] = val; }
+      if (parts[0] === "pf") { if (lang === "tj") p.features[+parts[2]] = v; else { const t = tr(p); if (!t.features?.length) t.features = [...(p.features || [])]; t.features[+parts[2]] = v; } }
+      if (parts[0] === "pt") p.tech[+parts[2]] = v;
+    }
+  }
+  if (!n) { toast("Ягон матн иваз нашуд"); stopEditing(); return; }
+  s.about = about.filter(Boolean).join("\n");
+  s.stack = (s.stack || []).filter(Boolean);
+  list.forEach(p => { p.features = (p.features || []).filter(Boolean); p.tech = (p.tech || []).filter(Boolean); Object.values(p.i18n || {}).forEach(t => { if (t.features) t.features = t.features.filter(Boolean); }); });
+  const btn = $("#eSave"); btn.disabled = true; btn.textContent = "Нигоҳ дошта истодааст…";
+  try { await save({site: s, projects: list, texts, flash: "Матнҳо нигоҳ дошта шуданд"}); stopEditing(); }
+  catch (err) { toast(errMsg(err), true); }
+  finally { btn.disabled = false; btn.textContent = "✓ Нигоҳ доштан"; }
+}
+$("#eStart").addEventListener("click", startEditing);
+$("#eCancel").addEventListener("click", () => { stopEditing(); toast("Тағйирот бекор шуд"); });
+$("#eSave").addEventListener("click", saveEditing);
+
+/* order chooser */
+const DEFAULT_ORDER_MSG = "Салом! Ман лоиҳаи «{лоиҳа}»-ро дар сайти шумо дидам ва мехоҳам ҳамин гуна барнома фармоиш диҳам. Метавонем муҳокима кунем?";
+const orderText = p => lang === "tj" ? String(site.orderMsg || DEFAULT_ORDER_MSG).replace(/\{лоиҳа\}/g, L(p, "title")) : DICT[lang]["order.msg"].replace("{p}", L(p, "title"));
+function orderLinks(p) {
+  const c = site.contact || {}, msg = orderText(p), enc = encodeURIComponent, out = [];
+  const w = waDigits(c.whatsapp); if (w) out.push({k: "wa", name: T("c.wa", "WhatsApp"), sub: U("order.auto"), href: `https://wa.me/${w}?text=${enc(msg)}`});
+  const t = tgTarget(c); if (t) out.push({k: "tg", name: T("c.tg", "Telegram"), sub: U("order.auto"), href: `https://t.me/${t.path}?text=${enc(msg)}`});
+  const i = ig(c.instagram); if (i) out.push({k: "ig", name: T("c.ig", "Instagram"), sub: U("order.igsub"), href: `https://ig.me/m/${i}?text=${enc(msg)}`, copy: true});
+  const e = mail(c.email); if (e) out.push({k: "em", name: T("c.em", "Почта"), sub: e, href: `mailto:${e}?subject=${enc(U("order.subject") + L(p, "title"))}&body=${enc(msg)}`});
+  return {msg, out};
+}
+const om = $("#om");
+let omLast = null;
+function openOrder(id) {
+  const p = projects.find(x => x.id === id); if (!p) return;
+  const {msg, out} = orderLinks(p);
+  if (!out.length) { toast(admin ? "Аввал дар «Тамос» WhatsApp ё Instagram-ро ворид кунед" : U("order.none"), true); return; }
+  omLast = document.activeElement;
+  $("#omTitle").textContent = T("order.btn", "Фармоиш додан") + ": " + L(p, "title");
+  $("#omSub").textContent = U("order.sub");
+  $("#omList").innerHTML = out.map((x, n) => `<a class="cb ${x.k}" href="${esc(x.href)}" target="_blank" rel="noopener" data-oi="${n}"><i>${CICONS[x.k]}</i><div><b>${esc(x.name)}</b><span>${esc(x.sub)}</span></div></a>`).join("");
+  $("#omMsg").innerHTML = `<b>${esc(U("order.msgLabel"))}</b>${esc(msg)}`;
+  $("#omList").onclick = async e => {
+    const a = e.target.closest("[data-oi]"); if (!a) return;
+    const x = out[+a.dataset.oi];
+    if (x.copy) { try { await navigator.clipboard.writeText(msg); toast(U("order.copied")); } catch (err) { toast("Паёмро аз поён нусха бардоред"); } }
+  };
+  om.classList.add("on"); document.body.style.overflow = "hidden";
+  $("#omClose").focus();
+}
+function closeOrder() { om.classList.remove("on"); if (!sheet.classList.contains("on")) document.body.style.overflow = ""; if (omLast) omLast.focus(); }
+$("#omClose").addEventListener("click", closeOrder);
+om.addEventListener("click", e => { if (e.target === om) closeOrder(); });
+document.addEventListener("click", e => { const b = e.target.closest("[data-order]"); if (b && !editing) { e.stopPropagation(); openOrder(b.dataset.order); } });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && om.classList.contains("on")) { e.stopImmediatePropagation(); closeOrder(); } }, true);
+
+/* QR code */
+const DEFAULT_URL = "https://raw.githack.com/Rohid2009/taj-store/barnomaho/index.html";
+let qrLib;
+function loadQr() {
+  if (window.qrcode) return Promise.resolve(window.qrcode);
+  if (qrLib) return qrLib;
+  qrLib = new Promise((res, rej) => {
+    const s = document.createElement("script");
+    s.src = "https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js";
+    s.onload = () => window.qrcode ? res(window.qrcode) : rej(new Error("qr"));
+    s.onerror = () => { qrLib = null; rej(new Error("qr")); };
+    document.head.appendChild(s);
+  });
+  return qrLib;
+}
+async function drawQr(box, url) {
+  try {
+    const q = await loadQr();
+    if (q.stringToBytesFuncs && q.stringToBytesFuncs["UTF-8"]) q.stringToBytes = q.stringToBytesFuncs["UTF-8"];
+    const qr = q(0, "M"); qr.addData(url); qr.make();
+    box.innerHTML = qr.createSvgTag({cellSize: 8, margin: 2, scalable: true});
+  } catch (e) { box.textContent = "QR сохта нашуд. Интернетро санҷед."; }
+}
+function editQr() {
+  const url = site.url || DEFAULT_URL;
+  showEditor(`
+    <h3>QR-коди сайт</h3>
+    <p class="hint" style="font-size:15px">Аз ин экран скриншот гиред ва дар визитка, озмун ё семинар нишон диҳед. Касе бо камераи телефон сканер кунад, сайт кушода мешавад.</p>
+    <div class="qrbox" id="qrbox">…</div>
+    <p class="qrurl" id="qrurl"></p>
+    <button type="button" class="btn ghost" id="qrcopy" style="justify-self:center">Нусхаи пайванд</button>
+    <label>Пайванди сайт <span class="hint">агар сайтро дар ҷои дигар гузоред, пайванди навро нависед</span><input name="url" maxlength="300" value="${esc(url)}"></label>
+    <div class="row"><button type="button" class="btn ghost" data-cancel>Пӯшидан</button><button type="submit" class="btn">Нигоҳ доштани пайванд</button></div>`,
+  async () => {
+    const v = edf.elements.url.value.trim();
+    if (!/^https:\/\/\S+$/.test(v)) throw fail("bad_url");
+    if (v === (site.url || DEFAULT_URL)) return;
+    await save({site: {...site, url: v}, flash: "Пайванди QR нигоҳ дошта шуд"});
+  });
+  const upd = () => { const v = edf.elements.url?.value.trim() || ""; $("#qrurl").textContent = v; if (/^https:\/\/\S+$/.test(v)) drawQr($("#qrbox"), v); };
+  let t; edf.oninput = () => { clearTimeout(t); t = setTimeout(upd, 250); };
+  $("#qrcopy").onclick = async ev => { try { await navigator.clipboard.writeText(edf.elements.url.value.trim()); ev.target.textContent = "Нусха шуд!"; } catch (e) { edf.elements.url.select(); } };
+  upd();
+}
+ERR.bad_url = "Пайванд бояд бо https:// сар шавад";
+$("#aQr").addEventListener("click", editQr);
+
+/* pin editor */
+function editPin() {
+  showEditor(`
+    <h3>Иваз кардани парол</h3>
+    <p class="hint" style="font-size:15px">Танҳо рақам, аз 4 то 12 рақам.</p>
+    <label>Пароли нав<input name="p1" inputmode="numeric" required maxlength="12" type="password"></label>
+    <label>Боз як бор<input name="p2" inputmode="numeric" required maxlength="12" type="password"></label>
+    <div class="row"><button type="button" class="btn ghost" data-cancel>Бекор</button><button type="submit" class="btn">Иваз кардан</button></div>`,
+  async () => {
+    const a = edf.elements.p1.value, b = edf.elements.p2.value;
+    if (!/^\d{4,12}$/.test(a)) throw fail("short_pin");
+    if (a !== b) throw fail("mismatch");
+    await api("change_pin", {newPin: a});
+    pin = a;
+    await save({pinLength: a.length, flash: "Парол иваз шуд"});
+  });
+}
+
+/* card tools */
+const armed = new Set();
+$("#grid").addEventListener("click", async e => {
+  const edb = e.target.closest("[data-ed]"), mv = e.target.closest("[data-mv]"), del = e.target.closest("[data-del]");
+  if (edb) return editProject(edb.dataset.ed);
+  if (mv) {
+    const list = projects.slice(), i = list.findIndex(p => p.id === mv.dataset.id), j = i + +mv.dataset.mv;
+    if (j < 0 || j >= list.length) return;
+    [list[i], list[j]] = [list[j], list[i]];
+    try { await save({projects: list, flash: "Тартиб нигоҳ дошта шуд"}); } catch (err) { toast(errMsg(err), true); }
+    return;
+  }
+  if (del) {
+    const id = del.dataset.del;
+    if (!armed.has(id)) { armed.add(id); del.classList.add("arm"); del.textContent = "Нест кунам?"; setTimeout(() => { armed.delete(id); if (del.isConnected) { del.classList.remove("arm"); del.textContent = "🗑"; } }, 3000); return; }
+    armed.delete(id);
+    const gone = projects.find(p => p.id === id);
+    try { await save({projects: projects.filter(p => p.id !== id), flash: "Лоиҳа нест карда шуд"}); dropAssets((gone?.media || []).map(m => m.path).filter(Boolean)); }
+    catch (err) { toast(errMsg(err), true); }
+  }
+});
+
+/* global events */
+$("#filters").addEventListener("click", e => { const b = e.target.closest("[data-f]"); if (b && !editing) { filter = b.dataset.f; render(); } });
+document.addEventListener("click", e => { const o = e.target.closest("[data-open]"); if (o) open(o.dataset.open, o.closest(".card") || o.querySelector("i") || o); });
+document.addEventListener("keydown", e => {
+  if (lock.classList.contains("on")) {
+    if (/^\d$/.test(e.key)) key(e.key);
+    else if (e.key === "Backspace") key("⌫");
+    else if (e.key === "Enter") key("✓");
+    else if (e.key === "Escape") closeLock();
+    return;
+  }
+  if (ed.classList.contains("on")) { if (e.key === "Escape") edf.querySelector("[data-cancel]")?.click(); return; }
+  if (!sheet.classList.contains("on")) return;
+  if (e.key === "Escape") closeSheet();
+  if (e.key === "ArrowRight") step(1);
+  if (e.key === "ArrowLeft") step(-1);
+});
+function fromHash() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (id === "admin") openLock();
+  else if (projects.some(p => p.id === id)) open(id);
+}
+window.addEventListener("hashchange", fromHash);
+
+render();
+countUp();
+fromHash();
+load();
+}
+</script>
+</body>
+</html>
